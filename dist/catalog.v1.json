@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "catalog_version": "2026.11.12.2",
-  "observed_at": "2026-11-12T20:53:46.000Z",
+  "catalog_version": "2026.11.27.1",
+  "observed_at": "2026-11-28T04:13:36.000Z",
   "sources": {
     "base": "https://blockrun.ai/api/v1/models?format=json",
     "solana": "https://sol.blockrun.ai/api/v1/models?format=json"
@@ -34,6 +34,7 @@
           "pricing": {
             "input": 10,
             "output": 50,
+            "platform_fee_percent": 5,
             "cache_read": 1,
             "cache_write": 12.5
           },
@@ -51,7 +52,8 @@
           "billing_mode": "paid",
           "pricing": {
             "input": 10,
-            "output": 50
+            "output": 50,
+            "platform_fee_percent": 5
           },
           "context_window": 1000000,
           "max_output": 128000
@@ -85,6 +87,7 @@
           "pricing": {
             "input": 10,
             "output": 50,
+            "platform_fee_percent": 5,
             "cache_read": 0.25,
             "cache_write": 12.5
           },
@@ -102,7 +105,8 @@
           "billing_mode": "paid",
           "pricing": {
             "input": 10,
-            "output": 50
+            "output": 50,
+            "platform_fee_percent": 5
           },
           "context_window": 1000000,
           "max_output": 128000
@@ -136,6 +140,7 @@
           "pricing": {
             "input": 8,
             "output": 40,
+            "platform_fee_percent": 5,
             "cache_read": 0.2,
             "cache_write": 10
           },
@@ -175,6 +180,7 @@
           "pricing": {
             "input": 1,
             "output": 5,
+            "platform_fee_percent": 5,
             "cache_read": 0.1,
             "cache_write": 1.25
           },
@@ -191,7 +197,16 @@
           "billing_mode": "paid",
           "pricing": {
             "input": 1,
-            "output": 5
+            "output": 5,
+            "platform_fee_percent": 5,
+            "cache_read": 0.1,
+            "cache_read_schemes": [
+              "batch-settlement"
+            ],
+            "cache_write": 1.25,
+            "cache_write_schemes": [
+              "batch-settlement"
+            ]
           },
           "context_window": 200000,
           "max_output": 64000
@@ -225,6 +240,7 @@
           "pricing": {
             "input": 5,
             "output": 25,
+            "platform_fee_percent": 5,
             "cache_read": 0.5,
             "cache_write": 6.25
           },
@@ -242,7 +258,16 @@
           "billing_mode": "paid",
           "pricing": {
             "input": 5,
-            "output": 25
+            "output": 25,
+            "platform_fee_percent": 5,
+            "cache_read": 0.5,
+            "cache_read_schemes": [
+              "batch-settlement"
+            ],
+            "cache_write": 6.25,
+            "cache_write_schemes": [
+              "batch-settlement"
+            ]
           },
           "context_window": 200000,
           "max_output": 64000
@@ -276,6 +301,7 @@
           "pricing": {
             "input": 5,
             "output": 25,
+            "platform_fee_percent": 5,
             "cache_read": 0.5,
             "cache_write": 6.25
           },
@@ -293,7 +319,16 @@
           "billing_mode": "paid",
           "pricing": {
             "input": 5,
-            "output": 25
+            "output": 25,
+            "platform_fee_percent": 5,
+            "cache_read": 0.5,
+            "cache_read_schemes": [
+              "batch-settlement"
+            ],
+            "cache_write": 6.25,
+            "cache_write_schemes": [
+              "batch-settlement"
+            ]
           },
           "context_window": 1000000,
           "max_output": 128000
@@ -327,6 +362,7 @@
           "pricing": {
             "input": 5,
             "output": 25,
+            "platform_fee_percent": 5,
             "cache_read": 0.5,
             "cache_write": 6.25
           },
@@ -344,7 +380,16 @@
           "billing_mode": "paid",
           "pricing": {
             "input": 5,
-            "output": 25
+            "output": 25,
+            "platform_fee_percent": 5,
+            "cache_read": 0.5,
+            "cache_read_schemes": [
+              "batch-settlement"
+            ],
+            "cache_write": 6.25,
+            "cache_write_schemes": [
+              "batch-settlement"
+            ]
           },
           "context_window": 1000000,
           "max_output": 128000
@@ -378,6 +423,7 @@
           "pricing": {
             "input": 5,
             "output": 25,
+            "platform_fee_percent": 5,
             "cache_read": 0.5,
             "cache_write": 6.25
           },
@@ -395,7 +441,16 @@
           "billing_mode": "paid",
           "pricing": {
             "input": 5,
-            "output": 25
+            "output": 25,
+            "platform_fee_percent": 5,
+            "cache_read": 0.5,
+            "cache_read_schemes": [
+              "batch-settlement"
+            ],
+            "cache_write": 6.25,
+            "cache_write_schemes": [
+              "batch-settlement"
+            ]
           },
           "context_window": 1000000,
           "max_output": 128000
@@ -429,6 +484,7 @@
           "pricing": {
             "input": 4,
             "output": 20,
+            "platform_fee_percent": 5,
             "cache_read": 0.2,
             "cache_write": 5
           },
@@ -446,7 +502,16 @@
           "billing_mode": "paid",
           "pricing": {
             "input": 4,
-            "output": 20
+            "output": 20,
+            "platform_fee_percent": 5,
+            "cache_read": 0.2,
+            "cache_read_schemes": [
+              "batch-settlement"
+            ],
+            "cache_write": 5,
+            "cache_write_schemes": [
+              "batch-settlement"
+            ]
           },
           "context_window": 1000000,
           "max_output": 128000
@@ -480,6 +545,7 @@
           "pricing": {
             "input": 3,
             "output": 15,
+            "platform_fee_percent": 5,
             "cache_read": 0.3,
             "cache_write": 3.75
           },
@@ -497,7 +563,16 @@
           "billing_mode": "paid",
           "pricing": {
             "input": 3,
-            "output": 15
+            "output": 15,
+            "platform_fee_percent": 5,
+            "cache_read": 0.3,
+            "cache_read_schemes": [
+              "batch-settlement"
+            ],
+            "cache_write": 3.75,
+            "cache_write_schemes": [
+              "batch-settlement"
+            ]
           },
           "context_window": 200000,
           "max_output": 64000
@@ -531,6 +606,7 @@
           "pricing": {
             "input": 3,
             "output": 15,
+            "platform_fee_percent": 5,
             "cache_read": 0.3,
             "cache_write": 3.75
           },
@@ -548,7 +624,16 @@
           "billing_mode": "paid",
           "pricing": {
             "input": 3,
-            "output": 15
+            "output": 15,
+            "platform_fee_percent": 5,
+            "cache_read": 0.3,
+            "cache_read_schemes": [
+              "batch-settlement"
+            ],
+            "cache_write": 3.75,
+            "cache_write_schemes": [
+              "batch-settlement"
+            ]
           },
           "context_window": 1000000,
           "max_output": 128000
@@ -582,6 +667,7 @@
           "pricing": {
             "input": 2,
             "output": 10,
+            "platform_fee_percent": 5,
             "cache_read": 0.2,
             "cache_write": 2.5
           },
@@ -599,7 +685,16 @@
           "billing_mode": "paid",
           "pricing": {
             "input": 2,
-            "output": 10
+            "output": 10,
+            "platform_fee_percent": 5,
+            "cache_read": 0.2,
+            "cache_read_schemes": [
+              "batch-settlement"
+            ],
+            "cache_write": 2.5,
+            "cache_write_schemes": [
+              "batch-settlement"
+            ]
           },
           "context_window": 1000000,
           "max_output": 128000
@@ -633,7 +728,8 @@
           "pricing": {
             "input": 2,
             "output": 10,
-            "cache_read": 0.2,
+            "platform_fee_percent": 5,
+            "cache_read": 0.1,
             "cache_write": 2.5
           },
           "context_window": 1000000,
@@ -650,7 +746,16 @@
           "billing_mode": "paid",
           "pricing": {
             "input": 2,
-            "output": 10
+            "output": 10,
+            "platform_fee_percent": 5,
+            "cache_read": 0.1,
+            "cache_read_schemes": [
+              "batch-settlement"
+            ],
+            "cache_write": 2.5,
+            "cache_write_schemes": [
+              "batch-settlement"
+            ]
           },
           "context_window": 1000000,
           "max_output": 128000
@@ -977,7 +1082,7 @@
       "name": "Cohere North Mini Code (Free)",
       "provider": "cohere",
       "description": "Cohere's North Mini Code, free. Compact coding model, 256K context, sub-second responses.",
-      "lifecycle": "active",
+      "lifecycle": "deprecated",
       "declared_capabilities": [
         "chat",
         "coding"
@@ -1000,7 +1105,7 @@
           "max_output": 16384
         },
         "solana": {
-          "listed": true,
+          "listed": false,
           "categories": [
             "chat",
             "coding"
@@ -1040,6 +1145,7 @@
           "pricing": {
             "input": 0.14,
             "output": 0.28,
+            "platform_fee_percent": 5,
             "cache_read": 0.006
           },
           "context_window": 1048576,
@@ -1056,6 +1162,7 @@
           "pricing": {
             "input": 0.14,
             "output": 0.28,
+            "platform_fee_percent": 5,
             "cache_read": 0.006,
             "cache_read_schemes": [
               "batch-settlement"
@@ -1093,6 +1200,7 @@
           "pricing": {
             "input": 0.14,
             "output": 0.28,
+            "platform_fee_percent": 5,
             "cache_read": 0.006
           },
           "context_window": 1048576,
@@ -1109,6 +1217,7 @@
           "pricing": {
             "input": 0.14,
             "output": 0.28,
+            "platform_fee_percent": 5,
             "cache_read": 0.006,
             "cache_read_schemes": [
               "batch-settlement"
@@ -1144,6 +1253,7 @@
           "pricing": {
             "input": 0.3,
             "output": 1.2,
+            "platform_fee_percent": 5,
             "cache_read": 0.006
           },
           "context_window": 1048576,
@@ -1160,6 +1270,7 @@
           "pricing": {
             "input": 0.3,
             "output": 1.2,
+            "platform_fee_percent": 5,
             "cache_read": 0.006,
             "cache_read_schemes": [
               "batch-settlement"
@@ -1195,6 +1306,7 @@
           "pricing": {
             "input": 1.32,
             "output": 3.96,
+            "platform_fee_percent": 5,
             "cache_read": 0.044
           },
           "context_window": 1048576,
@@ -1211,6 +1323,7 @@
           "pricing": {
             "input": 1.32,
             "output": 3.96,
+            "platform_fee_percent": 5,
             "cache_read": 0.044,
             "cache_read_schemes": [
               "batch-settlement"
@@ -1248,6 +1361,7 @@
           "pricing": {
             "input": 0.14,
             "output": 0.28,
+            "platform_fee_percent": 5,
             "cache_read": 0.006
           },
           "context_window": 1048576,
@@ -1264,6 +1378,7 @@
           "pricing": {
             "input": 0.14,
             "output": 0.28,
+            "platform_fee_percent": 5,
             "cache_read": 0.006,
             "cache_read_schemes": [
               "batch-settlement"
@@ -1476,14 +1591,16 @@
       "name": "Gemini 2.5 Flash",
       "provider": "google",
       "description": "Fast and efficient Gemini model with vision support",
-      "lifecycle": "active",
+      "lifecycle": "deprecated",
       "declared_capabilities": [
         "chat",
         "coding",
         "vision"
       ],
       "aliases": [],
-      "redirects": [],
+      "redirects": [
+        "google/gemini-3.5-flash-lite"
+      ],
       "networks": {
         "base": {
           "listed": true,
@@ -1496,6 +1613,7 @@
           "pricing": {
             "input": 0.3,
             "output": 2.5,
+            "platform_fee_percent": 5,
             "cache_read": 0.03
           },
           "context_window": 1048576,
@@ -1511,7 +1629,8 @@
           "billing_mode": "paid",
           "pricing": {
             "input": 0.3,
-            "output": 2.5
+            "output": 2.5,
+            "platform_fee_percent": 5
           },
           "context_window": 1048576,
           "max_output": 65536
@@ -1540,6 +1659,7 @@
           "pricing": {
             "input": 0.1,
             "output": 0.4,
+            "platform_fee_percent": 5,
             "cache_read": 0.01
           },
           "context_window": 1048576,
@@ -1554,7 +1674,8 @@
           "billing_mode": "paid",
           "pricing": {
             "input": 0.1,
-            "output": 0.4
+            "output": 0.4,
+            "platform_fee_percent": 5
           },
           "context_window": 1048576,
           "max_output": 65536
@@ -1566,7 +1687,7 @@
       "name": "Gemini 2.5 Pro",
       "provider": "google",
       "description": "Gemini 2.5 Pro — strong reasoning, coding, and mathematics",
-      "lifecycle": "active",
+      "lifecycle": "deprecated",
       "declared_capabilities": [
         "chat",
         "coding",
@@ -1574,7 +1695,9 @@
         "vision"
       ],
       "aliases": [],
-      "redirects": [],
+      "redirects": [
+        "google/gemini-3.8-flash"
+      ],
       "networks": {
         "base": {
           "listed": true,
@@ -1588,6 +1711,7 @@
           "pricing": {
             "input": 1.25,
             "output": 10,
+            "platform_fee_percent": 5,
             "cache_read": 0.125,
             "long_context": [
               {
@@ -1614,6 +1738,7 @@
           "pricing": {
             "input": 1.25,
             "output": 10,
+            "platform_fee_percent": 5,
             "long_context": [
               {
                 "threshold": 200000,
@@ -1654,7 +1779,8 @@
           "billing_mode": "paid",
           "pricing": {
             "input": 0.5,
-            "output": 3
+            "output": 3,
+            "platform_fee_percent": 5
           },
           "context_window": 1048576,
           "max_output": 65536
@@ -1670,7 +1796,8 @@
           "billing_mode": "paid",
           "pricing": {
             "input": 0.5,
-            "output": 3
+            "output": 3,
+            "platform_fee_percent": 5
           },
           "context_window": 1048576,
           "max_output": 65536
@@ -1700,6 +1827,7 @@
           "pricing": {
             "input": 0.25,
             "output": 1.5,
+            "platform_fee_percent": 5,
             "cache_read": 0.025
           },
           "context_window": 1048576,
@@ -1714,7 +1842,8 @@
           "billing_mode": "paid",
           "pricing": {
             "input": 0.25,
-            "output": 1.5
+            "output": 1.5,
+            "platform_fee_percent": 5
           },
           "context_window": 1048576,
           "max_output": 65536
@@ -1748,6 +1877,7 @@
           "pricing": {
             "input": 2,
             "output": 12,
+            "platform_fee_percent": 5,
             "cache_read": 0.2,
             "long_context": [
               {
@@ -1774,6 +1904,7 @@
           "pricing": {
             "input": 2,
             "output": 12,
+            "platform_fee_percent": 5,
             "long_context": [
               {
                 "threshold": 200000,
@@ -1793,7 +1924,7 @@
       "name": "Gemini 3.5 Flash",
       "provider": "google",
       "description": "Gemini 3.5 Flash with built-in thinking mode — frontier-class quality at Flash speed",
-      "lifecycle": "active",
+      "lifecycle": "deprecated",
       "declared_capabilities": [
         "chat",
         "coding",
@@ -1801,10 +1932,12 @@
         "vision"
       ],
       "aliases": [],
-      "redirects": [],
+      "redirects": [
+        "google/gemini-3.6-flash"
+      ],
       "networks": {
         "base": {
-          "listed": true,
+          "listed": false,
           "categories": [
             "chat",
             "coding",
@@ -1821,7 +1954,7 @@
           "max_output": 65536
         },
         "solana": {
-          "listed": true,
+          "listed": false,
           "categories": [
             "chat",
             "coding",
@@ -1861,6 +1994,7 @@
           "pricing": {
             "input": 0.3,
             "output": 2.5,
+            "platform_fee_percent": 5,
             "cache_read": 0.03
           },
           "context_window": 1048576,
@@ -1875,7 +2009,8 @@
           "billing_mode": "paid",
           "pricing": {
             "input": 0.3,
-            "output": 2.5
+            "output": 2.5,
+            "platform_fee_percent": 5
           },
           "context_window": 1048576,
           "max_output": 65536
@@ -1909,6 +2044,7 @@
           "pricing": {
             "input": 0.75,
             "output": 3.75,
+            "platform_fee_percent": 5,
             "cache_read": 0.075
           },
           "context_window": 1048576,
@@ -1925,7 +2061,8 @@
           "billing_mode": "paid",
           "pricing": {
             "input": 0.75,
-            "output": 3.75
+            "output": 3.75,
+            "platform_fee_percent": 5
           },
           "context_window": 1048576,
           "max_output": 65536
@@ -1959,6 +2096,7 @@
           "pricing": {
             "input": 0.75,
             "output": 3.75,
+            "platform_fee_percent": 5,
             "cache_read": 0.075
           },
           "context_window": 1048576,
@@ -1975,7 +2113,8 @@
           "billing_mode": "paid",
           "pricing": {
             "input": 0.75,
-            "output": 3.75
+            "output": 3.75,
+            "platform_fee_percent": 5
           },
           "context_window": 1048576,
           "max_output": 65536
@@ -1986,7 +2125,7 @@
       "id": "google/gemini-4-argon",
       "name": "Gemini 4 Argon",
       "provider": "google",
-      "description": "Google's efficient Gemini 4 model: Gemini 4 intelligence with faster responses and fewer tokens per turn than Carbon",
+      "description": "Google's mid-tier Gemini 4 model: Gemini 4 intelligence with faster responses and fewer tokens per turn than Carbon",
       "lifecycle": "active",
       "declared_capabilities": [
         "chat",
@@ -2009,6 +2148,7 @@
           "pricing": {
             "input": 2,
             "output": 10,
+            "platform_fee_percent": 5,
             "cache_read": 0.1
           },
           "context_window": 1048576,
@@ -2025,7 +2165,8 @@
           "billing_mode": "paid",
           "pricing": {
             "input": 2,
-            "output": 10
+            "output": 10,
+            "platform_fee_percent": 5
           },
           "context_window": 1048576,
           "max_output": 65536
@@ -2059,6 +2200,7 @@
           "pricing": {
             "input": 2,
             "output": 10,
+            "platform_fee_percent": 5,
             "cache_read": 0.1
           },
           "context_window": 1048576,
@@ -2075,10 +2217,157 @@
           "billing_mode": "paid",
           "pricing": {
             "input": 2,
-            "output": 10
+            "output": 10,
+            "platform_fee_percent": 5
           },
           "context_window": 1048576,
           "max_output": 65536
+        }
+      }
+    },
+    {
+      "id": "google/gemini-4-hydrogen",
+      "name": "Gemini 4 Hydrogen",
+      "provider": "google",
+      "description": "Google's fast, efficient Gemini 4 model for everyday coding and agentic work, with a 1M-token context window",
+      "lifecycle": "active",
+      "declared_capabilities": [
+        "chat",
+        "coding",
+        "reasoning",
+        "vision"
+      ],
+      "aliases": [],
+      "redirects": [],
+      "networks": {
+        "base": {
+          "listed": true,
+          "categories": [
+            "chat",
+            "coding",
+            "reasoning",
+            "vision"
+          ],
+          "billing_mode": "paid",
+          "pricing": {
+            "input": 1.5,
+            "output": 7.5,
+            "platform_fee_percent": 5,
+            "cache_read": 0.075
+          },
+          "context_window": 1048576,
+          "max_output": 65536
+        },
+        "solana": {
+          "listed": true,
+          "categories": [
+            "chat",
+            "coding",
+            "reasoning",
+            "vision"
+          ],
+          "billing_mode": "paid",
+          "pricing": {
+            "input": 1.5,
+            "output": 7.5,
+            "platform_fee_percent": 5
+          },
+          "context_window": 1048576,
+          "max_output": 65536
+        }
+      }
+    },
+    {
+      "id": "google/gemini-4-neon",
+      "name": "Gemini 4 Neon",
+      "provider": "google",
+      "description": "Google's newest Gemini 4 model, built for agentic coding, knowledge work and long-context reasoning, with a 1M-token context window",
+      "lifecycle": "active",
+      "declared_capabilities": [
+        "chat",
+        "coding",
+        "reasoning",
+        "vision"
+      ],
+      "aliases": [],
+      "redirects": [],
+      "networks": {
+        "base": {
+          "listed": true,
+          "categories": [
+            "chat",
+            "coding",
+            "reasoning",
+            "vision"
+          ],
+          "billing_mode": "paid",
+          "pricing": {
+            "input": 3,
+            "output": 15,
+            "platform_fee_percent": 5,
+            "cache_read": 0.15
+          },
+          "context_window": 1048576,
+          "max_output": 65536
+        },
+        "solana": {
+          "listed": true,
+          "categories": [
+            "chat",
+            "coding",
+            "reasoning",
+            "vision"
+          ],
+          "billing_mode": "paid",
+          "pricing": {
+            "input": 3,
+            "output": 15,
+            "platform_fee_percent": 5
+          },
+          "context_window": 1048576,
+          "max_output": 65536
+        }
+      }
+    },
+    {
+      "id": "google/gemini-decision-1",
+      "name": "Gemini Decision 1",
+      "provider": "google",
+      "description": "Gemini Decision 1 by Google: up to 1,000 yes/no, choice and score questions about one text or image input, each with a probability and a confidence. POST /v1/decisions, not /v1/chat/completions. Billed on input tokens only, plus the per-call fee.",
+      "lifecycle": "active",
+      "declared_capabilities": [
+        "judgment"
+      ],
+      "aliases": [],
+      "redirects": [],
+      "networks": {
+        "base": {
+          "listed": true,
+          "categories": [
+            "judgment"
+          ],
+          "billing_mode": "per_token",
+          "pricing": {
+            "input": 0.1,
+            "output": 0,
+            "transaction_fee": 0.001
+          },
+          "context_window": 262144
+        },
+        "solana": {
+          "listed": true,
+          "categories": [
+            "judgment"
+          ],
+          "billing_mode": "per_token",
+          "pricing": {
+            "input": 0.1,
+            "output": 0,
+            "per_call_fee_exact": 0.001,
+            "per_call_fee_batch": 0,
+            "service_fee": 0
+          },
+          "context_window": 262144
         }
       }
     },
@@ -2153,6 +2442,76 @@
       }
     },
     {
+      "id": "google/nano-banana-2-lite",
+      "name": "Nano Banana 2 Lite",
+      "provider": "google",
+      "description": "Google's Gemini 3.1 Flash Lite image generation - lowest-cost Nano Banana",
+      "lifecycle": "active",
+      "declared_capabilities": [
+        "image"
+      ],
+      "aliases": [],
+      "redirects": [],
+      "networks": {
+        "base": {
+          "listed": true,
+          "categories": [
+            "image"
+          ],
+          "billing_mode": "per_image",
+          "pricing": {
+            "per_image": 0.0525,
+            "transaction_fee": 0.001
+          }
+        },
+        "solana": {
+          "listed": true,
+          "categories": [
+            "image"
+          ],
+          "billing_mode": "per_image",
+          "pricing": {
+            "per_image": 0.0525
+          }
+        }
+      }
+    },
+    {
+      "id": "google/nano-banana-2.1",
+      "name": "Nano Banana 2.1",
+      "provider": "google",
+      "description": "Google's Nano Banana 2.1 image generation - newer Flash-tier model with thinking",
+      "lifecycle": "active",
+      "declared_capabilities": [
+        "image"
+      ],
+      "aliases": [],
+      "redirects": [],
+      "networks": {
+        "base": {
+          "listed": true,
+          "categories": [
+            "image"
+          ],
+          "billing_mode": "per_image",
+          "pricing": {
+            "per_image": 0.0735,
+            "transaction_fee": 0.001
+          }
+        },
+        "solana": {
+          "listed": true,
+          "categories": [
+            "image"
+          ],
+          "billing_mode": "per_image",
+          "pricing": {
+            "per_image": 0.0735
+          }
+        }
+      }
+    },
+    {
       "id": "google/nano-banana-pro",
       "name": "Nano Banana Pro",
       "provider": "google",
@@ -2171,7 +2530,7 @@
           ],
           "billing_mode": "per_image",
           "pricing": {
-            "per_image": 0.105,
+            "per_image": 0.1785,
             "transaction_fee": 0.001
           }
         },
@@ -2182,7 +2541,7 @@
           ],
           "billing_mode": "per_image",
           "pricing": {
-            "per_image": 0.105
+            "per_image": 0.1785
           }
         }
       }
@@ -2219,7 +2578,8 @@
           "billing_mode": "paid",
           "pricing": {
             "input": 1.25,
-            "output": 4.25
+            "output": 4.25,
+            "platform_fee_percent": 5
           },
           "context_window": 1048576,
           "max_output": 131072
@@ -2258,7 +2618,8 @@
           "billing_mode": "paid",
           "pricing": {
             "input": 4,
-            "output": 20
+            "output": 20,
+            "platform_fee_percent": 5
           },
           "context_window": 1048576,
           "max_output": 131072
@@ -2289,7 +2650,8 @@
           "billing_mode": "paid",
           "pricing": {
             "input": 0.3,
-            "output": 1.2
+            "output": 1.2,
+            "platform_fee_percent": 5
           },
           "context_window": 204800,
           "max_output": 16384
@@ -2304,7 +2666,8 @@
           "billing_mode": "paid",
           "pricing": {
             "input": 0.3,
-            "output": 1.2
+            "output": 1.2,
+            "platform_fee_percent": 5
           },
           "context_window": 204800,
           "max_output": 16384
@@ -2335,7 +2698,8 @@
           "billing_mode": "paid",
           "pricing": {
             "input": 0.3,
-            "output": 1.2
+            "output": 1.2,
+            "platform_fee_percent": 5
           },
           "context_window": 1048576,
           "max_output": 65536
@@ -2350,7 +2714,8 @@
           "billing_mode": "paid",
           "pricing": {
             "input": 0.3,
-            "output": 1.2
+            "output": 1.2,
+            "platform_fee_percent": 5
           },
           "context_window": 1048576,
           "max_output": 65536
@@ -2418,7 +2783,8 @@
           "billing_mode": "paid",
           "pricing": {
             "input": 1.36,
-            "output": 4.18
+            "output": 4.18,
+            "platform_fee_percent": 5
           },
           "context_window": 524288,
           "max_output": 262144
@@ -2434,7 +2800,8 @@
           "billing_mode": "paid",
           "pricing": {
             "input": 1.36,
-            "output": 4.18
+            "output": 4.18,
+            "platform_fee_percent": 5
           },
           "context_window": 524288,
           "max_output": 262144
@@ -2518,6 +2885,7 @@
           "pricing": {
             "input": 2,
             "output": 10,
+            "platform_fee_percent": 5,
             "cache_read": 0.2
           },
           "context_window": 1048576,
@@ -2534,7 +2902,8 @@
           "billing_mode": "paid",
           "pricing": {
             "input": 2,
-            "output": 10
+            "output": 10,
+            "platform_fee_percent": 5
           },
           "context_window": 1048576,
           "max_output": 65536
@@ -2599,7 +2968,7 @@
       "redirects": [],
       "networks": {
         "base": {
-          "listed": false,
+          "listed": true,
           "categories": [
             "chat",
             "coding",
@@ -2691,7 +3060,7 @@
       "redirects": [],
       "networks": {
         "base": {
-          "listed": false,
+          "listed": true,
           "categories": [
             "chat",
             "reasoning",
@@ -2926,6 +3295,7 @@
           "pricing": {
             "input": 5,
             "output": 30,
+            "platform_fee_percent": 5,
             "cache_read": 0.5
           },
           "context_window": 128000,
@@ -2940,7 +3310,8 @@
           "billing_mode": "paid",
           "pricing": {
             "input": 5,
-            "output": 30
+            "output": 30,
+            "platform_fee_percent": 5
           },
           "context_window": 128000,
           "max_output": 128000
@@ -2972,6 +3343,7 @@
           "pricing": {
             "input": 2,
             "output": 8,
+            "platform_fee_percent": 5,
             "cache_read": 0.5
           },
           "context_window": 128000,
@@ -2987,7 +3359,8 @@
           "billing_mode": "paid",
           "pricing": {
             "input": 2,
-            "output": 8
+            "output": 8,
+            "platform_fee_percent": 5
           },
           "context_window": 128000,
           "max_output": 32768
@@ -3018,6 +3391,7 @@
           "pricing": {
             "input": 0.4,
             "output": 1.6,
+            "platform_fee_percent": 5,
             "cache_read": 0.1
           },
           "context_window": 128000,
@@ -3033,7 +3407,8 @@
           "billing_mode": "paid",
           "pricing": {
             "input": 0.4,
-            "output": 1.6
+            "output": 1.6,
+            "platform_fee_percent": 5
           },
           "context_window": 128000,
           "max_output": 32768
@@ -3108,6 +3483,7 @@
           "pricing": {
             "input": 2.5,
             "output": 10,
+            "platform_fee_percent": 5,
             "cache_read": 1.25
           },
           "context_window": 128000,
@@ -3123,7 +3499,8 @@
           "billing_mode": "paid",
           "pricing": {
             "input": 2.5,
-            "output": 10
+            "output": 10,
+            "platform_fee_percent": 5
           },
           "context_window": 128000,
           "max_output": 16384
@@ -3154,6 +3531,7 @@
           "pricing": {
             "input": 0.15,
             "output": 0.6,
+            "platform_fee_percent": 5,
             "cache_read": 0.075
           },
           "context_window": 128000,
@@ -3169,7 +3547,8 @@
           "billing_mode": "paid",
           "pricing": {
             "input": 0.15,
-            "output": 0.6
+            "output": 0.6,
+            "platform_fee_percent": 5
           },
           "context_window": 128000,
           "max_output": 16384
@@ -3181,14 +3560,16 @@
       "name": "GPT-5 Mini",
       "provider": "openai",
       "description": "Cost-optimized reasoning and chat",
-      "lifecycle": "active",
+      "lifecycle": "deprecated",
       "declared_capabilities": [
         "chat",
         "coding",
         "vision"
       ],
       "aliases": [],
-      "redirects": [],
+      "redirects": [
+        "openai/gpt-5.6-luna"
+      ],
       "networks": {
         "base": {
           "listed": true,
@@ -3200,6 +3581,7 @@
           "pricing": {
             "input": 0.25,
             "output": 2,
+            "platform_fee_percent": 5,
             "cache_read": 0.025
           },
           "context_window": 200000,
@@ -3215,7 +3597,8 @@
           "billing_mode": "paid",
           "pricing": {
             "input": 0.25,
-            "output": 2
+            "output": 2,
+            "platform_fee_percent": 5
           },
           "context_window": 200000,
           "max_output": 128000
@@ -3249,6 +3632,7 @@
           "pricing": {
             "input": 1.25,
             "output": 10,
+            "platform_fee_percent": 5,
             "cache_read": 0.125
           },
           "context_window": 400000,
@@ -3265,7 +3649,8 @@
           "billing_mode": "paid",
           "pricing": {
             "input": 1.25,
-            "output": 10
+            "output": 10,
+            "platform_fee_percent": 5
           },
           "context_window": 400000,
           "max_output": 128000
@@ -3299,6 +3684,7 @@
           "pricing": {
             "input": 1.75,
             "output": 14,
+            "platform_fee_percent": 5,
             "cache_read": 0.175
           },
           "context_window": 400000,
@@ -3315,7 +3701,8 @@
           "billing_mode": "paid",
           "pricing": {
             "input": 1.75,
-            "output": 14
+            "output": 14,
+            "platform_fee_percent": 5
           },
           "context_window": 400000,
           "max_output": 128000
@@ -3348,7 +3735,8 @@
           "billing_mode": "paid",
           "pricing": {
             "input": 21,
-            "output": 168
+            "output": 168,
+            "platform_fee_percent": 5
           },
           "context_window": 400000,
           "max_output": 128000
@@ -3362,7 +3750,8 @@
           "billing_mode": "paid",
           "pricing": {
             "input": 21,
-            "output": 168
+            "output": 168,
+            "platform_fee_percent": 5
           },
           "context_window": 400000,
           "max_output": 128000
@@ -3394,6 +3783,7 @@
           "pricing": {
             "input": 1.75,
             "output": 14,
+            "platform_fee_percent": 5,
             "cache_read": 0.175
           },
           "context_window": 400000,
@@ -3409,7 +3799,8 @@
           "billing_mode": "paid",
           "pricing": {
             "input": 1.75,
-            "output": 14
+            "output": 14,
+            "platform_fee_percent": 5
           },
           "context_window": 400000,
           "max_output": 128000
@@ -3443,6 +3834,7 @@
           "pricing": {
             "input": 2.5,
             "output": 15,
+            "platform_fee_percent": 5,
             "cache_read": 0.25,
             "long_context": [
               {
@@ -3469,6 +3861,7 @@
           "pricing": {
             "input": 2.5,
             "output": 15,
+            "platform_fee_percent": 5,
             "long_context": [
               {
                 "threshold": 272000,
@@ -3508,6 +3901,7 @@
           "pricing": {
             "input": 0.75,
             "output": 4.5,
+            "platform_fee_percent": 5,
             "cache_read": 0.075
           },
           "context_window": 400000,
@@ -3523,7 +3917,8 @@
           "billing_mode": "paid",
           "pricing": {
             "input": 0.75,
-            "output": 4.5
+            "output": 4.5,
+            "platform_fee_percent": 5
           },
           "context_window": 400000,
           "max_output": 128000
@@ -3552,6 +3947,7 @@
           "pricing": {
             "input": 0.2,
             "output": 1.25,
+            "platform_fee_percent": 5,
             "cache_read": 0.02
           },
           "context_window": 1050000,
@@ -3566,7 +3962,8 @@
           "billing_mode": "paid",
           "pricing": {
             "input": 0.2,
-            "output": 1.25
+            "output": 1.25,
+            "platform_fee_percent": 5
           },
           "context_window": 400000,
           "max_output": 128000
@@ -3600,6 +3997,7 @@
           "pricing": {
             "input": 30,
             "output": 180,
+            "platform_fee_percent": 5,
             "long_context": [
               {
                 "threshold": 272000,
@@ -3622,6 +4020,7 @@
           "pricing": {
             "input": 30,
             "output": 180,
+            "platform_fee_percent": 5,
             "long_context": [
               {
                 "threshold": 272000,
@@ -3663,6 +4062,7 @@
           "pricing": {
             "input": 5,
             "output": 30,
+            "platform_fee_percent": 5,
             "cache_read": 0.5,
             "long_context": [
               {
@@ -3689,6 +4089,7 @@
           "pricing": {
             "input": 5,
             "output": 30,
+            "platform_fee_percent": 5,
             "long_context": [
               {
                 "threshold": 272000,
@@ -3730,6 +4131,7 @@
           "pricing": {
             "input": 30,
             "output": 180,
+            "platform_fee_percent": 5,
             "long_context": [
               {
                 "threshold": 272000,
@@ -3752,6 +4154,7 @@
           "pricing": {
             "input": 30,
             "output": 180,
+            "platform_fee_percent": 5,
             "long_context": [
               {
                 "threshold": 272000,
@@ -3791,6 +4194,7 @@
           "pricing": {
             "input": 0.2,
             "output": 1.2,
+            "platform_fee_percent": 5,
             "cache_read": 0.02,
             "cache_write": 0.25,
             "long_context": [
@@ -3818,6 +4222,11 @@
           "pricing": {
             "input": 0.2,
             "output": 1.2,
+            "platform_fee_percent": 5,
+            "cache_write": 0.25,
+            "cache_write_schemes": [
+              "batch-settlement"
+            ],
             "long_context": [
               {
                 "threshold": 272000,
@@ -3859,6 +4268,7 @@
           "pricing": {
             "input": 0.2,
             "output": 1.2,
+            "platform_fee_percent": 5,
             "cache_read": 0.02,
             "cache_write": 0.25,
             "long_context": [
@@ -3887,6 +4297,7 @@
           "pricing": {
             "input": 0.2,
             "output": 1.2,
+            "platform_fee_percent": 5,
             "long_context": [
               {
                 "threshold": 272000,
@@ -3928,6 +4339,7 @@
           "pricing": {
             "input": 4,
             "output": 20,
+            "platform_fee_percent": 5,
             "cache_read": 0.4,
             "cache_write": 5,
             "long_context": [
@@ -3956,6 +4368,11 @@
           "pricing": {
             "input": 4,
             "output": 20,
+            "platform_fee_percent": 5,
+            "cache_write": 5,
+            "cache_write_schemes": [
+              "batch-settlement"
+            ],
             "long_context": [
               {
                 "threshold": 272000,
@@ -3997,6 +4414,7 @@
           "pricing": {
             "input": 4,
             "output": 20,
+            "platform_fee_percent": 5,
             "cache_read": 0.4,
             "cache_write": 5,
             "long_context": [
@@ -4025,6 +4443,7 @@
           "pricing": {
             "input": 4,
             "output": 20,
+            "platform_fee_percent": 5,
             "long_context": [
               {
                 "threshold": 272000,
@@ -4066,6 +4485,7 @@
           "pricing": {
             "input": 2,
             "output": 12,
+            "platform_fee_percent": 5,
             "cache_read": 0.2,
             "cache_write": 2.5,
             "long_context": [
@@ -4094,6 +4514,11 @@
           "pricing": {
             "input": 2,
             "output": 12,
+            "platform_fee_percent": 5,
+            "cache_write": 2.5,
+            "cache_write_schemes": [
+              "batch-settlement"
+            ],
             "long_context": [
               {
                 "threshold": 272000,
@@ -4135,6 +4560,7 @@
           "pricing": {
             "input": 2,
             "output": 12,
+            "platform_fee_percent": 5,
             "cache_read": 0.2,
             "cache_write": 2.5,
             "long_context": [
@@ -4163,6 +4589,7 @@
           "pricing": {
             "input": 2,
             "output": 12,
+            "platform_fee_percent": 5,
             "long_context": [
               {
                 "threshold": 272000,
@@ -4204,6 +4631,7 @@
           "pricing": {
             "input": 10,
             "output": 50,
+            "platform_fee_percent": 5,
             "cache_read": 1,
             "cache_write": 12.5,
             "long_context": [
@@ -4232,6 +4660,11 @@
           "pricing": {
             "input": 10,
             "output": 50,
+            "platform_fee_percent": 5,
+            "cache_write": 12.5,
+            "cache_write_schemes": [
+              "batch-settlement"
+            ],
             "long_context": [
               {
                 "threshold": 272000,
@@ -4273,6 +4706,7 @@
           "pricing": {
             "input": 0.1,
             "output": 0.5,
+            "platform_fee_percent": 5,
             "cache_read": 0.01,
             "cache_write": 0.125,
             "long_context": [
@@ -4301,6 +4735,11 @@
           "pricing": {
             "input": 0.1,
             "output": 0.5,
+            "platform_fee_percent": 5,
+            "cache_write": 0.125,
+            "cache_write_schemes": [
+              "batch-settlement"
+            ],
             "long_context": [
               {
                 "threshold": 272000,
@@ -4337,10 +4776,14 @@
             "input": 0.1,
             "output": 0,
             "transaction_fee": 0.001,
-            "long_context": {
-              "threshold": 272000,
-              "input": 0.2
-            }
+            "long_context": [
+              {
+                "threshold": 272000,
+                "inclusive": false,
+                "input": 0.2,
+                "output": 0
+              }
+            ]
           }
         },
         "solana": {
@@ -4388,6 +4831,7 @@
           "pricing": {
             "input": 2,
             "output": 10,
+            "platform_fee_percent": 5,
             "cache_read": 0.2,
             "cache_write": 2.5,
             "long_context": [
@@ -4416,6 +4860,11 @@
           "pricing": {
             "input": 2,
             "output": 10,
+            "platform_fee_percent": 5,
+            "cache_write": 2.5,
+            "cache_write_schemes": [
+              "batch-settlement"
+            ],
             "long_context": [
               {
                 "threshold": 272000,
@@ -4457,6 +4906,7 @@
           "pricing": {
             "input": 2,
             "output": 10,
+            "platform_fee_percent": 5,
             "cache_read": 0.1,
             "cache_write": 2.5,
             "long_context": [
@@ -4485,6 +4935,239 @@
           "pricing": {
             "input": 2,
             "output": 10,
+            "platform_fee_percent": 5,
+            "cache_write": 2.5,
+            "cache_write_schemes": [
+              "batch-settlement"
+            ],
+            "long_context": [
+              {
+                "threshold": 272000,
+                "inclusive": false,
+                "input": 4,
+                "output": 15
+              }
+            ]
+          },
+          "context_window": 1050000,
+          "max_output": 128000
+        }
+      }
+    },
+    {
+      "id": "openai/gpt-6.1-terra",
+      "name": "GPT-6.1 Terra",
+      "provider": "openai",
+      "description": "OpenAI's cost-efficient GPT-6.1 model for coding, computer use and agents at scale. June 2026 knowledge, 1M context",
+      "lifecycle": "active",
+      "declared_capabilities": [
+        "chat",
+        "coding",
+        "reasoning",
+        "vision"
+      ],
+      "aliases": [],
+      "redirects": [],
+      "networks": {
+        "base": {
+          "listed": true,
+          "categories": [
+            "chat",
+            "coding",
+            "reasoning",
+            "vision"
+          ],
+          "billing_mode": "paid",
+          "pricing": {
+            "input": 1,
+            "output": 5,
+            "platform_fee_percent": 5,
+            "cache_read": 0.05,
+            "cache_write": 1.25,
+            "long_context": [
+              {
+                "threshold": 272000,
+                "inclusive": false,
+                "input": 2,
+                "output": 7.5,
+                "cache_read": 0.1,
+                "cache_write": 2.5
+              }
+            ]
+          },
+          "context_window": 1050000,
+          "max_output": 128000
+        },
+        "solana": {
+          "listed": true,
+          "categories": [
+            "chat",
+            "coding",
+            "reasoning",
+            "vision"
+          ],
+          "billing_mode": "paid",
+          "pricing": {
+            "input": 1,
+            "output": 5,
+            "platform_fee_percent": 5,
+            "cache_write": 1.25,
+            "cache_write_schemes": [
+              "exact",
+              "batch-settlement"
+            ],
+            "long_context": [
+              {
+                "threshold": 272000,
+                "inclusive": false,
+                "input": 2,
+                "output": 7.5
+              }
+            ]
+          },
+          "context_window": 1050000,
+          "max_output": 128000
+        }
+      }
+    },
+    {
+      "id": "openai/gpt-6.2-astra",
+      "name": "GPT-6.2 Astra",
+      "provider": "openai",
+      "description": "OpenAI's most capable GPT-6.2 model for the hardest long-horizon projects, from start to finish. May 2026 knowledge, 1M context",
+      "lifecycle": "active",
+      "declared_capabilities": [
+        "chat",
+        "coding",
+        "reasoning",
+        "vision"
+      ],
+      "aliases": [],
+      "redirects": [],
+      "networks": {
+        "base": {
+          "listed": true,
+          "categories": [
+            "chat",
+            "coding",
+            "reasoning",
+            "vision"
+          ],
+          "billing_mode": "paid",
+          "pricing": {
+            "input": 8,
+            "output": 40,
+            "platform_fee_percent": 5,
+            "cache_read": 0.4,
+            "cache_write": 10,
+            "long_context": [
+              {
+                "threshold": 272000,
+                "inclusive": false,
+                "input": 16,
+                "output": 60,
+                "cache_read": 0.8,
+                "cache_write": 20
+              }
+            ]
+          },
+          "context_window": 1050000,
+          "max_output": 128000
+        },
+        "solana": {
+          "listed": true,
+          "categories": [
+            "chat",
+            "coding",
+            "reasoning",
+            "vision"
+          ],
+          "billing_mode": "paid",
+          "pricing": {
+            "input": 8,
+            "output": 40,
+            "platform_fee_percent": 5,
+            "cache_write": 10,
+            "cache_write_schemes": [
+              "exact",
+              "batch-settlement"
+            ],
+            "long_context": [
+              {
+                "threshold": 272000,
+                "inclusive": false,
+                "input": 16,
+                "output": 60
+              }
+            ]
+          },
+          "context_window": 1050000,
+          "max_output": 128000
+        }
+      }
+    },
+    {
+      "id": "openai/gpt-6.2-sol",
+      "name": "GPT-6.2 Sol",
+      "provider": "openai",
+      "description": "OpenAI's everyday GPT-6.2 model for coding and agents at scale, June 2026 knowledge. 1M context",
+      "lifecycle": "active",
+      "declared_capabilities": [
+        "chat",
+        "coding",
+        "reasoning",
+        "vision"
+      ],
+      "aliases": [],
+      "redirects": [],
+      "networks": {
+        "base": {
+          "listed": true,
+          "categories": [
+            "chat",
+            "coding",
+            "reasoning",
+            "vision"
+          ],
+          "billing_mode": "paid",
+          "pricing": {
+            "input": 2,
+            "output": 10,
+            "platform_fee_percent": 5,
+            "cache_read": 0.1,
+            "cache_write": 2.5,
+            "long_context": [
+              {
+                "threshold": 272000,
+                "inclusive": false,
+                "input": 4,
+                "output": 15,
+                "cache_read": 0.2,
+                "cache_write": 5
+              }
+            ]
+          },
+          "context_window": 1050000,
+          "max_output": 128000
+        },
+        "solana": {
+          "listed": true,
+          "categories": [
+            "chat",
+            "coding",
+            "reasoning",
+            "vision"
+          ],
+          "billing_mode": "paid",
+          "pricing": {
+            "input": 2,
+            "output": 10,
+            "platform_fee_percent": 5,
+            "cache_write": 2.5,
+            "cache_write_schemes": [
+              "exact",
+              "batch-settlement"
+            ],
             "long_context": [
               {
                 "threshold": 272000,
@@ -4523,14 +5206,10 @@
           }
         },
         "solana": {
-          "listed": true,
-          "categories": [
-            "image"
-          ],
-          "billing_mode": "per_image",
-          "pricing": {
-            "per_image": 0.021
-          }
+          "listed": false,
+          "categories": [],
+          "billing_mode": "unavailable",
+          "pricing": {}
         }
       }
     },
@@ -4644,17 +5323,19 @@
       "name": "o1",
       "provider": "openai",
       "description": "Advanced reasoning model for complex tasks",
-      "lifecycle": "active",
+      "lifecycle": "deprecated",
       "declared_capabilities": [
         "chat",
         "coding",
         "reasoning"
       ],
       "aliases": [],
-      "redirects": [],
+      "redirects": [
+        "openai/gpt-5.4-mini"
+      ],
       "networks": {
         "base": {
-          "listed": true,
+          "listed": false,
           "categories": [
             "chat",
             "coding",
@@ -4670,7 +5351,7 @@
           "max_output": 100000
         },
         "solana": {
-          "listed": true,
+          "listed": false,
           "categories": [
             "coding",
             "reasoning"
@@ -4690,14 +5371,16 @@
       "name": "o3",
       "provider": "openai",
       "description": "o-series reasoning model with improved performance",
-      "lifecycle": "active",
+      "lifecycle": "deprecated",
       "declared_capabilities": [
         "chat",
         "coding",
         "reasoning"
       ],
       "aliases": [],
-      "redirects": [],
+      "redirects": [
+        "openai/gpt-5.4-mini"
+      ],
       "networks": {
         "base": {
           "listed": true,
@@ -4710,6 +5393,7 @@
           "pricing": {
             "input": 2,
             "output": 8,
+            "platform_fee_percent": 5,
             "cache_read": 0.5
           },
           "context_window": 200000,
@@ -4724,7 +5408,8 @@
           "billing_mode": "paid",
           "pricing": {
             "input": 2,
-            "output": 8
+            "output": 8,
+            "platform_fee_percent": 5
           },
           "context_window": 200000,
           "max_output": 100000
@@ -4736,17 +5421,19 @@
       "name": "o3-mini",
       "provider": "openai",
       "description": "Efficient reasoning model for STEM tasks",
-      "lifecycle": "active",
+      "lifecycle": "deprecated",
       "declared_capabilities": [
         "chat",
         "coding",
         "reasoning"
       ],
       "aliases": [],
-      "redirects": [],
+      "redirects": [
+        "openai/gpt-5.4-mini"
+      ],
       "networks": {
         "base": {
-          "listed": true,
+          "listed": false,
           "categories": [
             "chat",
             "coding",
@@ -4762,7 +5449,7 @@
           "max_output": 100000
         },
         "solana": {
-          "listed": true,
+          "listed": false,
           "categories": [
             "coding",
             "reasoning"
@@ -4782,16 +5469,18 @@
       "name": "o4-mini",
       "provider": "openai",
       "description": "Efficient o4-generation reasoning model",
-      "lifecycle": "active",
+      "lifecycle": "deprecated",
       "declared_capabilities": [
         "coding",
         "reasoning"
       ],
       "aliases": [],
-      "redirects": [],
+      "redirects": [
+        "openai/gpt-5.4-mini"
+      ],
       "networks": {
         "base": {
-          "listed": true,
+          "listed": false,
           "categories": [
             "coding",
             "reasoning"
@@ -4806,7 +5495,7 @@
           "max_output": 100000
         },
         "solana": {
-          "listed": true,
+          "listed": false,
           "categories": [
             "coding",
             "reasoning"
@@ -4843,7 +5532,8 @@
           "billing_mode": "paid",
           "pricing": {
             "input": 0.09,
-            "output": 0.18
+            "output": 0.18,
+            "platform_fee_percent": 5
           },
           "context_window": 1048576,
           "max_output": 131072
@@ -4857,7 +5547,8 @@
           "billing_mode": "paid",
           "pricing": {
             "input": 0.09,
-            "output": 0.18
+            "output": 0.18,
+            "platform_fee_percent": 5
           },
           "context_window": 1048576,
           "max_output": 131072
@@ -4932,6 +5623,7 @@
           "pricing": {
             "input": 0.03,
             "output": 0.13,
+            "platform_fee_percent": 5,
             "long_context": [
               {
                 "threshold": 32000,
@@ -4960,7 +5652,8 @@
           "billing_mode": "paid",
           "pricing": {
             "input": 0.03,
-            "output": 0.13
+            "output": 0.13,
+            "platform_fee_percent": 5
           },
           "context_window": 1000000,
           "max_output": 65536
@@ -4991,7 +5684,8 @@
           "billing_mode": "paid",
           "pricing": {
             "input": 1.475,
-            "output": 4.425
+            "output": 4.425,
+            "platform_fee_percent": 5
           },
           "context_window": 1000000,
           "max_output": 65536
@@ -5006,7 +5700,8 @@
           "billing_mode": "paid",
           "pricing": {
             "input": 1.475,
-            "output": 4.425
+            "output": 4.425,
+            "platform_fee_percent": 5
           },
           "context_window": 1000000,
           "max_output": 65536
@@ -5038,6 +5733,7 @@
           "pricing": {
             "input": 0.32,
             "output": 1.28,
+            "platform_fee_percent": 5,
             "long_context": [
               {
                 "threshold": 256000,
@@ -5060,7 +5756,8 @@
           "billing_mode": "paid",
           "pricing": {
             "input": 0.32,
-            "output": 1.28
+            "output": 1.28,
+            "platform_fee_percent": 5
           },
           "context_window": 1000000,
           "max_output": 131072
@@ -5093,7 +5790,8 @@
           "billing_mode": "paid",
           "pricing": {
             "input": 0.15,
-            "output": 0.47
+            "output": 0.47,
+            "platform_fee_percent": 5
           },
           "context_window": 1000000,
           "max_output": 131072
@@ -5109,7 +5807,8 @@
           "billing_mode": "paid",
           "pricing": {
             "input": 0.15,
-            "output": 0.47
+            "output": 0.47,
+            "platform_fee_percent": 5
           },
           "context_window": 1000000,
           "max_output": 131072
@@ -5140,7 +5839,8 @@
           "billing_mode": "paid",
           "pricing": {
             "input": 2,
-            "output": 6
+            "output": 6,
+            "platform_fee_percent": 5
           },
           "context_window": 1000000,
           "max_output": 131072
@@ -5155,7 +5855,8 @@
           "billing_mode": "paid",
           "pricing": {
             "input": 2,
-            "output": 6
+            "output": 6,
+            "platform_fee_percent": 5
           },
           "context_window": 1000000,
           "max_output": 131072
@@ -5192,7 +5893,8 @@
           "billing_mode": "paid",
           "pricing": {
             "input": 0.25,
-            "output": 1
+            "output": 1,
+            "platform_fee_percent": 5
           },
           "context_window": 1048576,
           "max_output": 131072
@@ -5223,7 +5925,8 @@
           "billing_mode": "paid",
           "pricing": {
             "input": 0.834,
-            "output": 2.501
+            "output": 2.501,
+            "platform_fee_percent": 5
           },
           "context_window": 1048576,
           "max_output": 64000
@@ -5238,7 +5941,8 @@
           "billing_mode": "paid",
           "pricing": {
             "input": 0.834,
-            "output": 2.501
+            "output": 2.501,
+            "platform_fee_percent": 5
           },
           "context_window": 1048576,
           "max_output": 64000
@@ -5272,6 +5976,7 @@
           "pricing": {
             "input": 1.25,
             "output": 2.5,
+            "platform_fee_percent": 5,
             "cache_read": 0.2,
             "long_context": [
               {
@@ -5298,6 +6003,7 @@
           "pricing": {
             "input": 1.25,
             "output": 2.5,
+            "platform_fee_percent": 5,
             "long_context": [
               {
                 "threshold": 200000,
@@ -5341,6 +6047,7 @@
           "pricing": {
             "input": 2,
             "output": 6,
+            "platform_fee_percent": 5,
             "cache_read": 0.3,
             "long_context": [
               {
@@ -5368,6 +6075,7 @@
           "pricing": {
             "input": 2,
             "output": 6,
+            "platform_fee_percent": 5,
             "long_context": [
               {
                 "threshold": 200000,
@@ -5411,6 +6119,7 @@
           "pricing": {
             "input": 2,
             "output": 6,
+            "platform_fee_percent": 5,
             "cache_read": 0.5,
             "long_context": [
               {
@@ -5438,6 +6147,7 @@
           "pricing": {
             "input": 2,
             "output": 6,
+            "platform_fee_percent": 5,
             "long_context": [
               {
                 "threshold": 200000,
@@ -5481,6 +6191,7 @@
           "pricing": {
             "input": 2,
             "output": 6,
+            "platform_fee_percent": 5,
             "cache_read": 0.5,
             "long_context": [
               {
@@ -5508,6 +6219,7 @@
           "pricing": {
             "input": 2,
             "output": 6,
+            "platform_fee_percent": 5,
             "long_context": [
               {
                 "threshold": 200000,
@@ -5545,6 +6257,7 @@
           "pricing": {
             "input": 1,
             "output": 2,
+            "platform_fee_percent": 5,
             "cache_read": 0.2,
             "long_context": [
               {
@@ -5569,6 +6282,7 @@
           "pricing": {
             "input": 1,
             "output": 2,
+            "platform_fee_percent": 5,
             "long_context": [
               {
                 "threshold": 200000,
@@ -5798,7 +6512,8 @@
           "billing_mode": "paid",
           "pricing": {
             "input": 0.14,
-            "output": 0.28
+            "output": 0.28,
+            "platform_fee_percent": 5
           },
           "context_window": 1048576,
           "max_output": 131072
@@ -5813,7 +6528,8 @@
           "billing_mode": "paid",
           "pricing": {
             "input": 0.14,
-            "output": 0.28
+            "output": 0.28,
+            "platform_fee_percent": 5
           },
           "context_window": 1048576,
           "max_output": 131072
@@ -5842,7 +6558,8 @@
           "billing_mode": "paid",
           "pricing": {
             "input": 0.435,
-            "output": 0.87
+            "output": 0.87,
+            "platform_fee_percent": 5
           },
           "context_window": 1048576,
           "max_output": 131072
@@ -5856,7 +6573,8 @@
           "billing_mode": "paid",
           "pricing": {
             "input": 0.435,
-            "output": 0.87
+            "output": 0.87,
+            "platform_fee_percent": 5
           },
           "context_window": 1048576,
           "max_output": 131072
@@ -5923,6 +6641,7 @@
           "pricing": {
             "input": 1,
             "output": 3.2,
+            "platform_fee_percent": 5,
             "cache_read": 0.2
           },
           "context_window": 200000,
@@ -5938,7 +6657,8 @@
           "billing_mode": "paid",
           "pricing": {
             "input": 1,
-            "output": 3.2
+            "output": 3.2,
+            "platform_fee_percent": 5
           },
           "context_window": 200000,
           "max_output": 128000
@@ -5967,7 +6687,8 @@
           "billing_mode": "paid",
           "pricing": {
             "input": 1.2,
-            "output": 4
+            "output": 4,
+            "platform_fee_percent": 5
           },
           "context_window": 200000,
           "max_output": 128000
@@ -5981,7 +6702,8 @@
           "billing_mode": "paid",
           "pricing": {
             "input": 1.2,
-            "output": 4
+            "output": 4,
+            "platform_fee_percent": 5
           },
           "context_window": 200000,
           "max_output": 128000
@@ -6013,6 +6735,7 @@
           "pricing": {
             "input": 1.4,
             "output": 4.4,
+            "platform_fee_percent": 5,
             "cache_read": 0.26
           },
           "context_window": 200000,
@@ -6028,7 +6751,8 @@
           "billing_mode": "paid",
           "pricing": {
             "input": 1.4,
-            "output": 4.4
+            "output": 4.4,
+            "platform_fee_percent": 5
           },
           "context_window": 200000,
           "max_output": 128000
@@ -6060,6 +6784,7 @@
           "pricing": {
             "input": 1.4,
             "output": 4.4,
+            "platform_fee_percent": 5,
             "cache_read": 0.26
           },
           "context_window": 1000000,
@@ -6075,7 +6800,8 @@
           "billing_mode": "paid",
           "pricing": {
             "input": 1.4,
-            "output": 4.4
+            "output": 4.4,
+            "platform_fee_percent": 5
           },
           "context_window": 1000000,
           "max_output": 131072
@@ -6107,6 +6833,7 @@
           "pricing": {
             "input": 1.4,
             "output": 4.4,
+            "platform_fee_percent": 5,
             "cache_read": 0.26
           },
           "context_window": 1000000,
@@ -6122,7 +6849,8 @@
           "billing_mode": "paid",
           "pricing": {
             "input": 1.4,
-            "output": 4.4
+            "output": 4.4,
+            "platform_fee_percent": 5
           },
           "context_window": 1000000,
           "max_output": 131072
@@ -6156,6 +6884,7 @@
           "pricing": {
             "input": 0.15,
             "output": 0.5,
+            "platform_fee_percent": 5,
             "cache_read": 0.03
           },
           "context_window": 1000000,
@@ -6172,7 +6901,8 @@
           "billing_mode": "paid",
           "pricing": {
             "input": 0.15,
-            "output": 0.5
+            "output": 0.5,
+            "platform_fee_percent": 5
           },
           "context_window": 1000000,
           "max_output": 131072

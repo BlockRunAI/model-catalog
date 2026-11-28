@@ -70,14 +70,14 @@ test('offline startup uses bundled network overlay', async () => {
   const after = await client.refresh();
   assert.equal(after.source, 'bundled');
   assert.deepEqual(after.models, before.models);
-  assert.ok(!after.groups.flatMap(g => g.models).some(m => m.id === 'openai/o3'));
+  assert.ok(!after.groups.flatMap(g => g.models).some(m => m.id === 'openai/gpt-5.5-pro'));
   assert.match(after.lastError, /offline/);
 });
 test('Base and Solana clients have separate membership', () => {
   const base = createCatalogClient({ network: 'base' }).current();
   const sol = createCatalogClient({ network: 'solana' }).current();
-  assert.ok(base.groups.flatMap(g => g.models).some(m => m.id === 'openai/o3'));
-  assert.ok(!sol.groups.flatMap(g => g.models).some(m => m.id === 'openai/o3'));
+  assert.ok(base.groups.flatMap(g => g.models).some(m => m.id === 'openai/gpt-5.5-pro'));
+  assert.ok(!sol.groups.flatMap(g => g.models).some(m => m.id === 'openai/gpt-5.5-pro'));
 });
 test('new model appears without policy edit; prices and removals follow refresh', async () => {
   let rows = [row()];
