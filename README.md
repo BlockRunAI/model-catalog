@@ -110,6 +110,67 @@ the product adapter. `FRANKLIN_CATALOG_OFFLINE=1` supports repeatable tests.
 The package can be installed from a pinned GitHub archive without an npm
 registry release. This package contains no payment signing or settlement code.
 
+## 2026-11-27 refresh
+
+Catalog `2026.11.27.1` re-imports both rails (Base 122 listed, Solana 124;
+90 Solana chat models) and moves the shared picker to the current model
+generation, which every BlockRun product adopted on 2026-11-27.
+
+Recommended group: each family's current model replaces its predecessor.
+Superseded models stay listed, priced and pinnable; they only leave the
+Recommended slots.
+
+- Anthropic: `claude-opus-5.5` ($4/$20) replaces Opus 5, 4.8 and 4.7;
+  `claude-sonnet-5.5` ($2/$10) replaces Sonnet 5 and 4.6. `claude-fable-5`
+  remains the recommended Fable: `claude-fable-5.2` ($8/$40) is listed on
+  Base (and Arc) but not Solana, which answers it with 503. The catalog
+  records that (`networks.solana.listed: false`), so the Base picker shows it
+  under "All other available models" and the Solana-scoped policy cannot
+  name it.
+- OpenAI: `gpt-6.2-astra` ($8/$40) and `gpt-6.2-sol` ($2/$10) join; 6.2 Sol
+  replaces GPT-5.6 Sol, GPT-5.5 and GPT-5.4. `gpt-6-luna` ($0.10/$0.50)
+  replaces GPT-5.6 Luna and GPT-5.4 Nano.
+- Google: the Gemini 4 line joins (Argon $2/$10, Carbon $2/$10, Hydrogen
+  $1.50/$7.50, Neon $3/$15; Hydrogen and Neon are not on Arc yet). 3.5 Flash
+  (retired), 3.1 Flash Lite and 3 Flash Preview leave in favour of 3.8 Flash,
+  3.6 Flash and 3.5 Flash Lite.
+- xAI: `grok-4.7` ($2/$6) replaces Grok 4.5.
+- Free: `cohere/north-mini-code` is no longer listed on either rail (Solana
+  answers it with Nemotron 3 Nano Omni) and leaves the free group.
+
+Retirements are recorded as `lifecycle: "deprecated"` with the gateway's
+`redirects` target. Deprecated rows leave the bundled (offline) picker; live
+rows still come from the gateway.
+
+| Id | Redirects to | Status |
+| --- | --- | --- |
+| `google/gemini-3.5-flash` | `google/gemini-3.6-flash` | unlisted |
+| `openai/o1`, `openai/o3-mini`, `openai/o4-mini` | `openai/gpt-5.4-mini` | unlisted |
+| `openai/o3` | `openai/gpt-5.4-mini` | still listed |
+| `google/gemini-2.5-flash` | `google/gemini-3.5-flash-lite` | listed until 2026-12-01 |
+| `google/gemini-2.5-pro` | `google/gemini-3.8-flash` | listed until 2026-12-01 |
+| `openai/gpt-5-mini` | `openai/gpt-5.6-luna` | listed until 2026-12-11 |
+
+Shortcuts: `opus`, `sonnet` and `claude` keep Opus 5.5 / Sonnet 5.5, and the
+provider-prefixed `anthropic/opus`, `anthropic/sonnet` and `anthropic/claude`
+now agree with them. `gpt` moves to GPT-6.2 Astra, `gpt-balanced` to 6.2 Sol,
+`gemini` to 3.1 Pro and `flash` to 3.8 Flash. Pins of retired ids name the
+model the gateway answers with (`gemini-2.5-pro` -> 3.8 Flash,
+`gemini-2.5-flash` -> 3.5 Flash Lite, `gemini-3.5-flash` -> 3.6 Flash,
+`gpt-5-mini` -> GPT-5.6 Luna, `o1`/`o3`/`o4`/`o4-mini` -> GPT-5.4 Mini,
+`north-mini*` -> Nemotron 3 Nano Omni; `coder-free`/`free-code` -> Laguna XS
+2.1). New exact-name shortcuts: `gpt-6.2-sol`, `gpt-6.2-astra`,
+`gpt-6.1-terra`, `gemini-4-hydrogen`, `gemini-4-neon`.
+
+The draft router policy follows the same successors. The gateways now report
+`platform_fee_percent` inside `pricing` for paid models, and Solana publishes
+Anthropic cache prices; both arrive with this import. Other live changes:
+Sonnet 5.5 cache reads are $0.10, Nano Banana Pro is $0.1785 per image, and
+`openai/gpt-image-1` is no longer listed on Solana. New non-chat rows:
+`google/gemini-decision-1`, `google/nano-banana-2.1`,
+`google/nano-banana-2-lite`; new chat row `openai/gpt-6.1-terra` ($1/$5) is
+catalog-only.
+
 ## 2026-10-20 refresh (4)
 
 Catalog `2026.10.20.4` re-imports both rails and adds `google/gemini-4-argon`,

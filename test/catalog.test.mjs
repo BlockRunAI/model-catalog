@@ -14,7 +14,7 @@ test("source catalog and policies satisfy cross-file invariants", () => {
 });
 
 test("network overlays preserve known Base and Solana differences", () => {
-  const model = catalog.models.find((entry) => entry.id === "openai/o3");
+  const model = catalog.models.find((entry) => entry.id === "openai/gpt-5.5-pro");
   assert.ok(model);
   assert.equal(model.networks.base.categories.includes("chat"), true);
   assert.equal(model.networks.solana.categories.includes("chat"), false);
@@ -37,6 +37,24 @@ test("free router policy contains only free Solana chat models", () => {
       assert.equal(network?.listed && network.categories.includes("chat"), true, id);
       assert.equal(network?.billing_mode, "free", id);
     }
+  }
+});
+
+test("policies and redirects never target a deprecated or sunset model", () => {
+  // Deprecated rows leave the bundled picker, so a reference to one would
+  // silently vanish offline. Retirements must move their references.
+  const lifecycle = new Map(catalog.models.map((model) => [model.id, model.lifecycle]));
+  const view = pickerPolicy.views.default_chat;
+  const targets = [
+    ...view.model_ids,
+    ...Object.values(view.shortcuts),
+    ...Object.values(routerPolicy.candidate_sets).flat(),
+    ...Object.values(routerPolicy.free_candidate_sets).flat(),
+    ...catalog.models.flatMap((model) => model.redirects),
+  ];
+  for (const id of targets) {
+    if (!lifecycle.has(id)) continue; // virtual entries such as blockrun/auto
+    assert.ok(["active", "preview"].includes(lifecycle.get(id)), id);
   }
 });
 
