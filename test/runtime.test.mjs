@@ -104,6 +104,29 @@ test('TTL and concurrent refreshes share one fetch', async () => {
   await client.refresh(); assert.equal(calls, 1);
   clock = 111; await client.refresh(); assert.equal(calls, 2);
 });
+test('force during an in-flight refresh fetches again after it settles', async () => {
+  let calls = 0, rows = [row('test/old')], release;
+  const gate = new Promise(resolve => { release = resolve; });
+  const client = createCatalogClient({
+    ttlMs: 60000,
+    now: () => 100,
+    fetch: async () => {
+      calls++;
+      const captured = rows;
+      await gate;
+      return response(captured);
+    },
+  });
+  const first = client.refresh();
+  rows = [row('test/new')];
+  const forced = client.refresh({ force: true });
+  release();
+  const [initial, updated] = await Promise.all([first, forced]);
+  assert.equal(calls, 2, 'force must not be swallowed by the in-flight fetch');
+  assert.equal(initial.models[0].id, 'test/old');
+  assert.equal(updated.models[0].id, 'test/new');
+  assert.equal(client.current().models[0].id, 'test/new');
+});
 for (const [name, rows] of Object.entries({ empty: [], duplicate: [row(), row()], negative: [row('test/a', { pricing: { input: -1, output: 1 } })], missing: [row('test/a', { pricing: {} })], freePaid: [row('test/a', { billing_mode: 'free' })] })) {
   test(`malformed ${name} update preserves last good data`, async () => {
     let bad = false;
