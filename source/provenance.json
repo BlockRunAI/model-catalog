@@ -1,7 +1,7 @@
 {
   "clawrouter_commit": "9ab5b7c11352e39d79c6efdae390e8799ab88cc6",
   "clawrouter_date": "2026-09-29T14:50:59Z",
-  "catalog_version": "2026.11.27.1",
+  "catalog_version": "2026.12.01.1",
   "base_models": 122,
   "solana_models": 124,
   "solana_chat_models": 90,
