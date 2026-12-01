@@ -110,6 +110,19 @@ the product adapter. `FRANKLIN_CATALOG_OFFLINE=1` supports repeatable tests.
 The package can be installed from a pinned GitHub archive without an npm
 registry release. This package contains no payment signing or settlement code.
 
+## 2026-12-01 pricing refresh
+
+Catalog `2026.12.01.1` refreshes every network entry's `pricing` from the live
+Base and Solana gateways. Nothing else changes: names, lifecycle, redirects,
+picker and router policy are untouched.
+
+- `google/gemini-4-argon` and `google/gemini-4-carbon` are $4/$20 (Base cache
+  read $0.20), up from Google's introductory $2/$10, which ended 2026-11-30.
+- The 5% chat platform fee is gone on both rails (owner 2026-11-30):
+  `platform_fee_percent` is 0 on every chat row.
+- Media drops the 5% markup: images, ElevenLabs speech and sound effects, and
+  Seedance per-second rates are the provider's price. Music stays $0.20.
+
 ## 2026-11-27 refresh
 
 Catalog `2026.11.27.1` re-imports both rails (Base 122 listed, Solana 124;

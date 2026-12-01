@@ -1,8 +1,8 @@
 {
   "catalog": {
     "schema_version": 1,
-    "catalog_version": "2026.11.27.1",
-    "observed_at": "2026-11-28T04:13:36.000Z",
+    "catalog_version": "2026.12.01.1",
+    "observed_at": "2026-12-01T05:14:32.675Z",
     "sources": {
       "base": "https://blockrun.ai/api/v1/models?format=json",
       "solana": "https://sol.blockrun.ai/api/v1/models?format=json"
@@ -35,7 +35,7 @@
             "pricing": {
               "input": 10,
               "output": 50,
-              "platform_fee_percent": 5,
+              "platform_fee_percent": 0,
               "cache_read": 1,
               "cache_write": 12.5
             },
@@ -54,7 +54,7 @@
             "pricing": {
               "input": 10,
               "output": 50,
-              "platform_fee_percent": 5
+              "platform_fee_percent": 0
             },
             "context_window": 1000000,
             "max_output": 128000
@@ -88,7 +88,7 @@
             "pricing": {
               "input": 10,
               "output": 50,
-              "platform_fee_percent": 5,
+              "platform_fee_percent": 0,
               "cache_read": 0.25,
               "cache_write": 12.5
             },
@@ -107,7 +107,7 @@
             "pricing": {
               "input": 10,
               "output": 50,
-              "platform_fee_percent": 5
+              "platform_fee_percent": 0
             },
             "context_window": 1000000,
             "max_output": 128000
@@ -141,7 +141,7 @@
             "pricing": {
               "input": 8,
               "output": 40,
-              "platform_fee_percent": 5,
+              "platform_fee_percent": 0,
               "cache_read": 0.2,
               "cache_write": 10
             },
@@ -181,7 +181,7 @@
             "pricing": {
               "input": 1,
               "output": 5,
-              "platform_fee_percent": 5,
+              "platform_fee_percent": 0,
               "cache_read": 0.1,
               "cache_write": 1.25
             },
@@ -199,7 +199,7 @@
             "pricing": {
               "input": 1,
               "output": 5,
-              "platform_fee_percent": 5,
+              "platform_fee_percent": 0,
               "cache_read": 0.1,
               "cache_read_schemes": [
                 "batch-settlement"
@@ -241,7 +241,7 @@
             "pricing": {
               "input": 5,
               "output": 25,
-              "platform_fee_percent": 5,
+              "platform_fee_percent": 0,
               "cache_read": 0.5,
               "cache_write": 6.25
             },
@@ -260,7 +260,7 @@
             "pricing": {
               "input": 5,
               "output": 25,
-              "platform_fee_percent": 5,
+              "platform_fee_percent": 0,
               "cache_read": 0.5,
               "cache_read_schemes": [
                 "batch-settlement"
@@ -302,7 +302,7 @@
             "pricing": {
               "input": 5,
               "output": 25,
-              "platform_fee_percent": 5,
+              "platform_fee_percent": 0,
               "cache_read": 0.5,
               "cache_write": 6.25
             },
@@ -321,7 +321,7 @@
             "pricing": {
               "input": 5,
               "output": 25,
-              "platform_fee_percent": 5,
+              "platform_fee_percent": 0,
               "cache_read": 0.5,
               "cache_read_schemes": [
                 "batch-settlement"
@@ -363,7 +363,7 @@
             "pricing": {
               "input": 5,
               "output": 25,
-              "platform_fee_percent": 5,
+              "platform_fee_percent": 0,
               "cache_read": 0.5,
               "cache_write": 6.25
             },
@@ -382,7 +382,7 @@
             "pricing": {
               "input": 5,
               "output": 25,
-              "platform_fee_percent": 5,
+              "platform_fee_percent": 0,
               "cache_read": 0.5,
               "cache_read_schemes": [
                 "batch-settlement"
@@ -424,7 +424,7 @@
             "pricing": {
               "input": 5,
               "output": 25,
-              "platform_fee_percent": 5,
+              "platform_fee_percent": 0,
               "cache_read": 0.5,
               "cache_write": 6.25
             },
@@ -443,7 +443,7 @@
             "pricing": {
               "input": 5,
               "output": 25,
-              "platform_fee_percent": 5,
+              "platform_fee_percent": 0,
               "cache_read": 0.5,
               "cache_read_schemes": [
                 "batch-settlement"
@@ -485,7 +485,7 @@
             "pricing": {
               "input": 4,
               "output": 20,
-              "platform_fee_percent": 5,
+              "platform_fee_percent": 0,
               "cache_read": 0.2,
               "cache_write": 5
             },
@@ -504,7 +504,7 @@
             "pricing": {
               "input": 4,
               "output": 20,
-              "platform_fee_percent": 5,
+              "platform_fee_percent": 0,
               "cache_read": 0.2,
               "cache_read_schemes": [
                 "batch-settlement"
@@ -546,7 +546,7 @@
             "pricing": {
               "input": 3,
               "output": 15,
-              "platform_fee_percent": 5,
+              "platform_fee_percent": 0,
               "cache_read": 0.3,
               "cache_write": 3.75
             },
@@ -565,7 +565,7 @@
             "pricing": {
               "input": 3,
               "output": 15,
-              "platform_fee_percent": 5,
+              "platform_fee_percent": 0,
               "cache_read": 0.3,
               "cache_read_schemes": [
                 "batch-settlement"
@@ -607,7 +607,7 @@
             "pricing": {
               "input": 3,
               "output": 15,
-              "platform_fee_percent": 5,
+              "platform_fee_percent": 0,
               "cache_read": 0.3,
               "cache_write": 3.75
             },
@@ -626,7 +626,7 @@
             "pricing": {
               "input": 3,
               "output": 15,
-              "platform_fee_percent": 5,
+              "platform_fee_percent": 0,
               "cache_read": 0.3,
               "cache_read_schemes": [
                 "batch-settlement"
@@ -668,7 +668,7 @@
             "pricing": {
               "input": 2,
               "output": 10,
-              "platform_fee_percent": 5,
+              "platform_fee_percent": 0,
               "cache_read": 0.2,
               "cache_write": 2.5
             },
@@ -687,7 +687,7 @@
             "pricing": {
               "input": 2,
               "output": 10,
-              "platform_fee_percent": 5,
+              "platform_fee_percent": 0,
               "cache_read": 0.2,
               "cache_read_schemes": [
                 "batch-settlement"
@@ -729,7 +729,7 @@
             "pricing": {
               "input": 2,
               "output": 10,
-              "platform_fee_percent": 5,
+              "platform_fee_percent": 0,
               "cache_read": 0.1,
               "cache_write": 2.5
             },
@@ -748,7 +748,7 @@
             "pricing": {
               "input": 2,
               "output": 10,
-              "platform_fee_percent": 5,
+              "platform_fee_percent": 0,
               "cache_read": 0.1,
               "cache_read_schemes": [
                 "batch-settlement"
@@ -832,7 +832,7 @@
             ],
             "billing_mode": "per_character",
             "pricing": {
-              "per_1k_chars": 0.315,
+              "per_1k_chars": 0.3,
               "max_input_chars": 3000
             }
           }
@@ -857,7 +857,7 @@
             ],
             "billing_mode": "per_second",
             "pricing": {
-              "per_second": 0.070783146,
+              "per_second": 0.06741252,
               "per_call_surcharge": 0,
               "transaction_fee": 0.001,
               "default_duration_seconds": 5,
@@ -871,7 +871,7 @@
             ],
             "billing_mode": "per_second",
             "pricing": {
-              "per_second": 0.070783146,
+              "per_second": 0.06741252,
               "per_call_surcharge": 0,
               "default_duration_seconds": 5,
               "max_duration_seconds": 12
@@ -898,7 +898,7 @@
             ],
             "billing_mode": "per_second",
             "pricing": {
-              "per_second": 0.22709592675,
+              "per_second": 0.216281835,
               "per_call_surcharge": 0,
               "transaction_fee": 0.001,
               "default_duration_seconds": 5,
@@ -912,7 +912,7 @@
             ],
             "billing_mode": "per_second",
             "pricing": {
-              "per_second": 0.22709592675,
+              "per_second": 0.216281835,
               "per_call_surcharge": 0,
               "default_duration_seconds": 5,
               "max_duration_seconds": 15
@@ -939,7 +939,7 @@
             ],
             "billing_mode": "per_second",
             "pricing": {
-              "per_second": 0.165160674,
+              "per_second": 0.15729588,
               "per_call_surcharge": 0,
               "transaction_fee": 0.001,
               "default_duration_seconds": 5,
@@ -953,7 +953,7 @@
             ],
             "billing_mode": "per_second",
             "pricing": {
-              "per_second": 0.165160674,
+              "per_second": 0.15729588,
               "per_call_surcharge": 0,
               "default_duration_seconds": 5,
               "max_duration_seconds": 15
@@ -980,7 +980,7 @@
             ],
             "billing_mode": "per_second",
             "pricing": {
-              "per_second": 0.07971075,
+              "per_second": 0.075915,
               "per_call_surcharge": 0,
               "transaction_fee": 0.001,
               "default_duration_seconds": 5,
@@ -994,7 +994,7 @@
             ],
             "billing_mode": "per_second",
             "pricing": {
-              "per_second": 0.07971075,
+              "per_second": 0.075915,
               "per_call_surcharge": 0,
               "default_duration_seconds": 5,
               "max_duration_seconds": 15
@@ -1021,7 +1021,7 @@
             ],
             "billing_mode": "per_second",
             "pricing": {
-              "per_second": 0.31557485925,
+              "per_second": 0.300547485,
               "per_call_surcharge": 0,
               "transaction_fee": 0.001,
               "default_duration_seconds": 5,
@@ -1035,7 +1035,7 @@
             ],
             "billing_mode": "per_second",
             "pricing": {
-              "per_second": 0.31557485925,
+              "per_second": 0.300547485,
               "per_call_surcharge": 0,
               "default_duration_seconds": 5,
               "max_duration_seconds": 30
@@ -1062,7 +1062,7 @@
             ],
             "billing_mode": "per_image",
             "pricing": {
-              "per_image": 0.04725,
+              "per_image": 0.045,
               "transaction_fee": 0.001
             }
           },
@@ -1073,7 +1073,7 @@
             ],
             "billing_mode": "per_image",
             "pricing": {
-              "per_image": 0.04725
+              "per_image": 0.045
             }
           }
         }
@@ -1146,7 +1146,7 @@
             "pricing": {
               "input": 0.14,
               "output": 0.28,
-              "platform_fee_percent": 5,
+              "platform_fee_percent": 0,
               "cache_read": 0.006
             },
             "context_window": 1048576,
@@ -1163,7 +1163,7 @@
             "pricing": {
               "input": 0.14,
               "output": 0.28,
-              "platform_fee_percent": 5,
+              "platform_fee_percent": 0,
               "cache_read": 0.006,
               "cache_read_schemes": [
                 "batch-settlement"
@@ -1201,7 +1201,7 @@
             "pricing": {
               "input": 0.14,
               "output": 0.28,
-              "platform_fee_percent": 5,
+              "platform_fee_percent": 0,
               "cache_read": 0.006
             },
             "context_window": 1048576,
@@ -1218,7 +1218,7 @@
             "pricing": {
               "input": 0.14,
               "output": 0.28,
-              "platform_fee_percent": 5,
+              "platform_fee_percent": 0,
               "cache_read": 0.006,
               "cache_read_schemes": [
                 "batch-settlement"
@@ -1254,7 +1254,7 @@
             "pricing": {
               "input": 0.3,
               "output": 1.2,
-              "platform_fee_percent": 5,
+              "platform_fee_percent": 0,
               "cache_read": 0.006
             },
             "context_window": 1048576,
@@ -1271,7 +1271,7 @@
             "pricing": {
               "input": 0.3,
               "output": 1.2,
-              "platform_fee_percent": 5,
+              "platform_fee_percent": 0,
               "cache_read": 0.006,
               "cache_read_schemes": [
                 "batch-settlement"
@@ -1307,7 +1307,7 @@
             "pricing": {
               "input": 1.32,
               "output": 3.96,
-              "platform_fee_percent": 5,
+              "platform_fee_percent": 0,
               "cache_read": 0.044
             },
             "context_window": 1048576,
@@ -1324,7 +1324,7 @@
             "pricing": {
               "input": 1.32,
               "output": 3.96,
-              "platform_fee_percent": 5,
+              "platform_fee_percent": 0,
               "cache_read": 0.044,
               "cache_read_schemes": [
                 "batch-settlement"
@@ -1362,7 +1362,7 @@
             "pricing": {
               "input": 0.14,
               "output": 0.28,
-              "platform_fee_percent": 5,
+              "platform_fee_percent": 0,
               "cache_read": 0.006
             },
             "context_window": 1048576,
@@ -1379,7 +1379,7 @@
             "pricing": {
               "input": 0.14,
               "output": 0.28,
-              "platform_fee_percent": 5,
+              "platform_fee_percent": 0,
               "cache_read": 0.006,
               "cache_read_schemes": [
                 "batch-settlement"
@@ -1411,7 +1411,7 @@
             ],
             "billing_mode": "per_character",
             "pricing": {
-              "per_1k_chars": 0.0525,
+              "per_1k_chars": 0.05,
               "transaction_fee": 0.001,
               "max_input_chars": 40000
             }
@@ -1424,7 +1424,7 @@
             ],
             "billing_mode": "per_character",
             "pricing": {
-              "per_1k_chars": 0.0525,
+              "per_1k_chars": 0.05,
               "max_input_chars": 40000
             }
           }
@@ -1451,7 +1451,7 @@
             ],
             "billing_mode": "per_character",
             "pricing": {
-              "per_1k_chars": 0.105,
+              "per_1k_chars": 0.1,
               "transaction_fee": 0.001,
               "max_input_chars": 10000
             }
@@ -1464,7 +1464,7 @@
             ],
             "billing_mode": "per_character",
             "pricing": {
-              "per_1k_chars": 0.105,
+              "per_1k_chars": 0.1,
               "max_input_chars": 10000
             }
           }
@@ -1489,7 +1489,7 @@
             ],
             "billing_mode": "per_generation",
             "pricing": {
-              "per_generation": 0.0525,
+              "per_generation": 0.05,
               "transaction_fee": 0.001,
               "max_duration_seconds": 22
             }
@@ -1501,7 +1501,7 @@
             ],
             "billing_mode": "per_generation",
             "pricing": {
-              "per_generation": 0.0525,
+              "per_generation": 0.05,
               "max_duration_seconds": 22
             }
           }
@@ -1528,7 +1528,7 @@
             ],
             "billing_mode": "per_character",
             "pricing": {
-              "per_1k_chars": 0.0525,
+              "per_1k_chars": 0.05,
               "transaction_fee": 0.001,
               "max_input_chars": 40000
             }
@@ -1541,7 +1541,7 @@
             ],
             "billing_mode": "per_character",
             "pricing": {
-              "per_1k_chars": 0.0525,
+              "per_1k_chars": 0.05,
               "max_input_chars": 40000
             }
           }
@@ -1568,7 +1568,7 @@
             ],
             "billing_mode": "per_character",
             "pricing": {
-              "per_1k_chars": 0.105,
+              "per_1k_chars": 0.1,
               "transaction_fee": 0.001,
               "max_input_chars": 5000
             }
@@ -1581,7 +1581,7 @@
             ],
             "billing_mode": "per_character",
             "pricing": {
-              "per_1k_chars": 0.105,
+              "per_1k_chars": 0.1,
               "max_input_chars": 5000
             }
           }
@@ -1614,7 +1614,7 @@
             "pricing": {
               "input": 0.3,
               "output": 2.5,
-              "platform_fee_percent": 5,
+              "platform_fee_percent": 0,
               "cache_read": 0.03
             },
             "context_window": 1048576,
@@ -1631,7 +1631,7 @@
             "pricing": {
               "input": 0.3,
               "output": 2.5,
-              "platform_fee_percent": 5
+              "platform_fee_percent": 0
             },
             "context_window": 1048576,
             "max_output": 65536
@@ -1660,7 +1660,7 @@
             "pricing": {
               "input": 0.1,
               "output": 0.4,
-              "platform_fee_percent": 5,
+              "platform_fee_percent": 0,
               "cache_read": 0.01
             },
             "context_window": 1048576,
@@ -1676,7 +1676,7 @@
             "pricing": {
               "input": 0.1,
               "output": 0.4,
-              "platform_fee_percent": 5
+              "platform_fee_percent": 0
             },
             "context_window": 1048576,
             "max_output": 65536
@@ -1712,7 +1712,7 @@
             "pricing": {
               "input": 1.25,
               "output": 10,
-              "platform_fee_percent": 5,
+              "platform_fee_percent": 0,
               "cache_read": 0.125,
               "long_context": [
                 {
@@ -1739,7 +1739,7 @@
             "pricing": {
               "input": 1.25,
               "output": 10,
-              "platform_fee_percent": 5,
+              "platform_fee_percent": 0,
               "long_context": [
                 {
                   "threshold": 200000,
@@ -1781,7 +1781,7 @@
             "pricing": {
               "input": 0.5,
               "output": 3,
-              "platform_fee_percent": 5
+              "platform_fee_percent": 0
             },
             "context_window": 1048576,
             "max_output": 65536
@@ -1798,7 +1798,7 @@
             "pricing": {
               "input": 0.5,
               "output": 3,
-              "platform_fee_percent": 5
+              "platform_fee_percent": 0
             },
             "context_window": 1048576,
             "max_output": 65536
@@ -1828,7 +1828,7 @@
             "pricing": {
               "input": 0.25,
               "output": 1.5,
-              "platform_fee_percent": 5,
+              "platform_fee_percent": 0,
               "cache_read": 0.025
             },
             "context_window": 1048576,
@@ -1844,7 +1844,7 @@
             "pricing": {
               "input": 0.25,
               "output": 1.5,
-              "platform_fee_percent": 5
+              "platform_fee_percent": 0
             },
             "context_window": 1048576,
             "max_output": 65536
@@ -1878,7 +1878,7 @@
             "pricing": {
               "input": 2,
               "output": 12,
-              "platform_fee_percent": 5,
+              "platform_fee_percent": 0,
               "cache_read": 0.2,
               "long_context": [
                 {
@@ -1905,7 +1905,7 @@
             "pricing": {
               "input": 2,
               "output": 12,
-              "platform_fee_percent": 5,
+              "platform_fee_percent": 0,
               "long_context": [
                 {
                   "threshold": 200000,
@@ -1995,7 +1995,7 @@
             "pricing": {
               "input": 0.3,
               "output": 2.5,
-              "platform_fee_percent": 5,
+              "platform_fee_percent": 0,
               "cache_read": 0.03
             },
             "context_window": 1048576,
@@ -2011,7 +2011,7 @@
             "pricing": {
               "input": 0.3,
               "output": 2.5,
-              "platform_fee_percent": 5
+              "platform_fee_percent": 0
             },
             "context_window": 1048576,
             "max_output": 65536
@@ -2045,7 +2045,7 @@
             "pricing": {
               "input": 0.75,
               "output": 3.75,
-              "platform_fee_percent": 5,
+              "platform_fee_percent": 0,
               "cache_read": 0.075
             },
             "context_window": 1048576,
@@ -2063,7 +2063,7 @@
             "pricing": {
               "input": 0.75,
               "output": 3.75,
-              "platform_fee_percent": 5
+              "platform_fee_percent": 0
             },
             "context_window": 1048576,
             "max_output": 65536
@@ -2097,7 +2097,7 @@
             "pricing": {
               "input": 0.75,
               "output": 3.75,
-              "platform_fee_percent": 5,
+              "platform_fee_percent": 0,
               "cache_read": 0.075
             },
             "context_window": 1048576,
@@ -2115,7 +2115,7 @@
             "pricing": {
               "input": 0.75,
               "output": 3.75,
-              "platform_fee_percent": 5
+              "platform_fee_percent": 0
             },
             "context_window": 1048576,
             "max_output": 65536
@@ -2147,10 +2147,10 @@
             ],
             "billing_mode": "paid",
             "pricing": {
-              "input": 2,
-              "output": 10,
-              "platform_fee_percent": 5,
-              "cache_read": 0.1
+              "input": 4,
+              "output": 20,
+              "platform_fee_percent": 0,
+              "cache_read": 0.2
             },
             "context_window": 1048576,
             "max_output": 65536
@@ -2165,9 +2165,9 @@
             ],
             "billing_mode": "paid",
             "pricing": {
-              "input": 2,
-              "output": 10,
-              "platform_fee_percent": 5
+              "input": 4,
+              "output": 20,
+              "platform_fee_percent": 0
             },
             "context_window": 1048576,
             "max_output": 65536
@@ -2199,10 +2199,10 @@
             ],
             "billing_mode": "paid",
             "pricing": {
-              "input": 2,
-              "output": 10,
-              "platform_fee_percent": 5,
-              "cache_read": 0.1
+              "input": 4,
+              "output": 20,
+              "platform_fee_percent": 0,
+              "cache_read": 0.2
             },
             "context_window": 1048576,
             "max_output": 65536
@@ -2217,9 +2217,9 @@
             ],
             "billing_mode": "paid",
             "pricing": {
-              "input": 2,
-              "output": 10,
-              "platform_fee_percent": 5
+              "input": 4,
+              "output": 20,
+              "platform_fee_percent": 0
             },
             "context_window": 1048576,
             "max_output": 65536
@@ -2253,7 +2253,7 @@
             "pricing": {
               "input": 1.5,
               "output": 7.5,
-              "platform_fee_percent": 5,
+              "platform_fee_percent": 0,
               "cache_read": 0.075
             },
             "context_window": 1048576,
@@ -2271,7 +2271,7 @@
             "pricing": {
               "input": 1.5,
               "output": 7.5,
-              "platform_fee_percent": 5
+              "platform_fee_percent": 0
             },
             "context_window": 1048576,
             "max_output": 65536
@@ -2305,7 +2305,7 @@
             "pricing": {
               "input": 3,
               "output": 15,
-              "platform_fee_percent": 5,
+              "platform_fee_percent": 0,
               "cache_read": 0.15
             },
             "context_window": 1048576,
@@ -2323,7 +2323,7 @@
             "pricing": {
               "input": 3,
               "output": 15,
-              "platform_fee_percent": 5
+              "platform_fee_percent": 0
             },
             "context_window": 1048576,
             "max_output": 65536
@@ -2391,7 +2391,7 @@
             ],
             "billing_mode": "per_image",
             "pricing": {
-              "per_image": 0.0525,
+              "per_image": 0.05,
               "transaction_fee": 0.001
             }
           },
@@ -2402,7 +2402,7 @@
             ],
             "billing_mode": "per_image",
             "pricing": {
-              "per_image": 0.0525
+              "per_image": 0.05
             }
           }
         }
@@ -2426,7 +2426,7 @@
             ],
             "billing_mode": "per_image",
             "pricing": {
-              "per_image": 0.0945,
+              "per_image": 0.09,
               "transaction_fee": 0.001
             }
           },
@@ -2437,7 +2437,7 @@
             ],
             "billing_mode": "per_image",
             "pricing": {
-              "per_image": 0.0945
+              "per_image": 0.09
             }
           }
         }
@@ -2461,7 +2461,7 @@
             ],
             "billing_mode": "per_image",
             "pricing": {
-              "per_image": 0.0525,
+              "per_image": 0.05,
               "transaction_fee": 0.001
             }
           },
@@ -2472,7 +2472,7 @@
             ],
             "billing_mode": "per_image",
             "pricing": {
-              "per_image": 0.0525
+              "per_image": 0.05
             }
           }
         }
@@ -2496,7 +2496,7 @@
             ],
             "billing_mode": "per_image",
             "pricing": {
-              "per_image": 0.0735,
+              "per_image": 0.07,
               "transaction_fee": 0.001
             }
           },
@@ -2507,7 +2507,7 @@
             ],
             "billing_mode": "per_image",
             "pricing": {
-              "per_image": 0.0735
+              "per_image": 0.07
             }
           }
         }
@@ -2531,7 +2531,7 @@
             ],
             "billing_mode": "per_image",
             "pricing": {
-              "per_image": 0.1785,
+              "per_image": 0.17,
               "transaction_fee": 0.001
             }
           },
@@ -2542,7 +2542,7 @@
             ],
             "billing_mode": "per_image",
             "pricing": {
-              "per_image": 0.1785
+              "per_image": 0.17
             }
           }
         }
@@ -2580,7 +2580,7 @@
             "pricing": {
               "input": 1.25,
               "output": 4.25,
-              "platform_fee_percent": 5
+              "platform_fee_percent": 0
             },
             "context_window": 1048576,
             "max_output": 131072
@@ -2620,7 +2620,7 @@
             "pricing": {
               "input": 4,
               "output": 20,
-              "platform_fee_percent": 5
+              "platform_fee_percent": 0
             },
             "context_window": 1048576,
             "max_output": 131072
@@ -2652,7 +2652,7 @@
             "pricing": {
               "input": 0.3,
               "output": 1.2,
-              "platform_fee_percent": 5
+              "platform_fee_percent": 0
             },
             "context_window": 204800,
             "max_output": 16384
@@ -2668,7 +2668,7 @@
             "pricing": {
               "input": 0.3,
               "output": 1.2,
-              "platform_fee_percent": 5
+              "platform_fee_percent": 0
             },
             "context_window": 204800,
             "max_output": 16384
@@ -2700,7 +2700,7 @@
             "pricing": {
               "input": 0.3,
               "output": 1.2,
-              "platform_fee_percent": 5
+              "platform_fee_percent": 0
             },
             "context_window": 1048576,
             "max_output": 65536
@@ -2716,7 +2716,7 @@
             "pricing": {
               "input": 0.3,
               "output": 1.2,
-              "platform_fee_percent": 5
+              "platform_fee_percent": 0
             },
             "context_window": 1048576,
             "max_output": 65536
@@ -2785,7 +2785,7 @@
             "pricing": {
               "input": 1.36,
               "output": 4.18,
-              "platform_fee_percent": 5
+              "platform_fee_percent": 0
             },
             "context_window": 524288,
             "max_output": 262144
@@ -2802,7 +2802,7 @@
             "pricing": {
               "input": 1.36,
               "output": 4.18,
-              "platform_fee_percent": 5
+              "platform_fee_percent": 0
             },
             "context_window": 524288,
             "max_output": 262144
@@ -2886,7 +2886,7 @@
             "pricing": {
               "input": 2,
               "output": 10,
-              "platform_fee_percent": 5,
+              "platform_fee_percent": 0,
               "cache_read": 0.2
             },
             "context_window": 1048576,
@@ -2904,7 +2904,7 @@
             "pricing": {
               "input": 2,
               "output": 10,
-              "platform_fee_percent": 5
+              "platform_fee_percent": 0
             },
             "context_window": 1048576,
             "max_output": 65536
@@ -3296,7 +3296,7 @@
             "pricing": {
               "input": 5,
               "output": 30,
-              "platform_fee_percent": 5,
+              "platform_fee_percent": 0,
               "cache_read": 0.5
             },
             "context_window": 128000,
@@ -3312,7 +3312,7 @@
             "pricing": {
               "input": 5,
               "output": 30,
-              "platform_fee_percent": 5
+              "platform_fee_percent": 0
             },
             "context_window": 128000,
             "max_output": 128000
@@ -3344,7 +3344,7 @@
             "pricing": {
               "input": 2,
               "output": 8,
-              "platform_fee_percent": 5,
+              "platform_fee_percent": 0,
               "cache_read": 0.5
             },
             "context_window": 128000,
@@ -3361,7 +3361,7 @@
             "pricing": {
               "input": 2,
               "output": 8,
-              "platform_fee_percent": 5
+              "platform_fee_percent": 0
             },
             "context_window": 128000,
             "max_output": 32768
@@ -3392,7 +3392,7 @@
             "pricing": {
               "input": 0.4,
               "output": 1.6,
-              "platform_fee_percent": 5,
+              "platform_fee_percent": 0,
               "cache_read": 0.1
             },
             "context_window": 128000,
@@ -3409,7 +3409,7 @@
             "pricing": {
               "input": 0.4,
               "output": 1.6,
-              "platform_fee_percent": 5
+              "platform_fee_percent": 0
             },
             "context_window": 128000,
             "max_output": 32768
@@ -3484,7 +3484,7 @@
             "pricing": {
               "input": 2.5,
               "output": 10,
-              "platform_fee_percent": 5,
+              "platform_fee_percent": 0,
               "cache_read": 1.25
             },
             "context_window": 128000,
@@ -3501,7 +3501,7 @@
             "pricing": {
               "input": 2.5,
               "output": 10,
-              "platform_fee_percent": 5
+              "platform_fee_percent": 0
             },
             "context_window": 128000,
             "max_output": 16384
@@ -3532,7 +3532,7 @@
             "pricing": {
               "input": 0.15,
               "output": 0.6,
-              "platform_fee_percent": 5,
+              "platform_fee_percent": 0,
               "cache_read": 0.075
             },
             "context_window": 128000,
@@ -3549,7 +3549,7 @@
             "pricing": {
               "input": 0.15,
               "output": 0.6,
-              "platform_fee_percent": 5
+              "platform_fee_percent": 0
             },
             "context_window": 128000,
             "max_output": 16384
@@ -3582,7 +3582,7 @@
             "pricing": {
               "input": 0.25,
               "output": 2,
-              "platform_fee_percent": 5,
+              "platform_fee_percent": 0,
               "cache_read": 0.025
             },
             "context_window": 200000,
@@ -3599,7 +3599,7 @@
             "pricing": {
               "input": 0.25,
               "output": 2,
-              "platform_fee_percent": 5
+              "platform_fee_percent": 0
             },
             "context_window": 200000,
             "max_output": 128000
@@ -3633,7 +3633,7 @@
             "pricing": {
               "input": 1.25,
               "output": 10,
-              "platform_fee_percent": 5,
+              "platform_fee_percent": 0,
               "cache_read": 0.125
             },
             "context_window": 400000,
@@ -3651,7 +3651,7 @@
             "pricing": {
               "input": 1.25,
               "output": 10,
-              "platform_fee_percent": 5
+              "platform_fee_percent": 0
             },
             "context_window": 400000,
             "max_output": 128000
@@ -3685,7 +3685,7 @@
             "pricing": {
               "input": 1.75,
               "output": 14,
-              "platform_fee_percent": 5,
+              "platform_fee_percent": 0,
               "cache_read": 0.175
             },
             "context_window": 400000,
@@ -3703,7 +3703,7 @@
             "pricing": {
               "input": 1.75,
               "output": 14,
-              "platform_fee_percent": 5
+              "platform_fee_percent": 0
             },
             "context_window": 400000,
             "max_output": 128000
@@ -3737,7 +3737,7 @@
             "pricing": {
               "input": 21,
               "output": 168,
-              "platform_fee_percent": 5
+              "platform_fee_percent": 0
             },
             "context_window": 400000,
             "max_output": 128000
@@ -3752,7 +3752,7 @@
             "pricing": {
               "input": 21,
               "output": 168,
-              "platform_fee_percent": 5
+              "platform_fee_percent": 0
             },
             "context_window": 400000,
             "max_output": 128000
@@ -3784,7 +3784,7 @@
             "pricing": {
               "input": 1.75,
               "output": 14,
-              "platform_fee_percent": 5,
+              "platform_fee_percent": 0,
               "cache_read": 0.175
             },
             "context_window": 400000,
@@ -3801,7 +3801,7 @@
             "pricing": {
               "input": 1.75,
               "output": 14,
-              "platform_fee_percent": 5
+              "platform_fee_percent": 0
             },
             "context_window": 400000,
             "max_output": 128000
@@ -3835,7 +3835,7 @@
             "pricing": {
               "input": 2.5,
               "output": 15,
-              "platform_fee_percent": 5,
+              "platform_fee_percent": 0,
               "cache_read": 0.25,
               "long_context": [
                 {
@@ -3862,7 +3862,7 @@
             "pricing": {
               "input": 2.5,
               "output": 15,
-              "platform_fee_percent": 5,
+              "platform_fee_percent": 0,
               "long_context": [
                 {
                   "threshold": 272000,
@@ -3902,7 +3902,7 @@
             "pricing": {
               "input": 0.75,
               "output": 4.5,
-              "platform_fee_percent": 5,
+              "platform_fee_percent": 0,
               "cache_read": 0.075
             },
             "context_window": 400000,
@@ -3919,7 +3919,7 @@
             "pricing": {
               "input": 0.75,
               "output": 4.5,
-              "platform_fee_percent": 5
+              "platform_fee_percent": 0
             },
             "context_window": 400000,
             "max_output": 128000
@@ -3948,7 +3948,7 @@
             "pricing": {
               "input": 0.2,
               "output": 1.25,
-              "platform_fee_percent": 5,
+              "platform_fee_percent": 0,
               "cache_read": 0.02
             },
             "context_window": 1050000,
@@ -3964,7 +3964,7 @@
             "pricing": {
               "input": 0.2,
               "output": 1.25,
-              "platform_fee_percent": 5
+              "platform_fee_percent": 0
             },
             "context_window": 400000,
             "max_output": 128000
@@ -3998,7 +3998,7 @@
             "pricing": {
               "input": 30,
               "output": 180,
-              "platform_fee_percent": 5,
+              "platform_fee_percent": 0,
               "long_context": [
                 {
                   "threshold": 272000,
@@ -4021,7 +4021,7 @@
             "pricing": {
               "input": 30,
               "output": 180,
-              "platform_fee_percent": 5,
+              "platform_fee_percent": 0,
               "long_context": [
                 {
                   "threshold": 272000,
@@ -4063,7 +4063,7 @@
             "pricing": {
               "input": 5,
               "output": 30,
-              "platform_fee_percent": 5,
+              "platform_fee_percent": 0,
               "cache_read": 0.5,
               "long_context": [
                 {
@@ -4090,7 +4090,7 @@
             "pricing": {
               "input": 5,
               "output": 30,
-              "platform_fee_percent": 5,
+              "platform_fee_percent": 0,
               "long_context": [
                 {
                   "threshold": 272000,
@@ -4132,7 +4132,7 @@
             "pricing": {
               "input": 30,
               "output": 180,
-              "platform_fee_percent": 5,
+              "platform_fee_percent": 0,
               "long_context": [
                 {
                   "threshold": 272000,
@@ -4155,7 +4155,7 @@
             "pricing": {
               "input": 30,
               "output": 180,
-              "platform_fee_percent": 5,
+              "platform_fee_percent": 0,
               "long_context": [
                 {
                   "threshold": 272000,
@@ -4195,7 +4195,7 @@
             "pricing": {
               "input": 0.2,
               "output": 1.2,
-              "platform_fee_percent": 5,
+              "platform_fee_percent": 0,
               "cache_read": 0.02,
               "cache_write": 0.25,
               "long_context": [
@@ -4223,7 +4223,7 @@
             "pricing": {
               "input": 0.2,
               "output": 1.2,
-              "platform_fee_percent": 5,
+              "platform_fee_percent": 0,
               "cache_write": 0.25,
               "cache_write_schemes": [
                 "batch-settlement"
@@ -4269,7 +4269,7 @@
             "pricing": {
               "input": 0.2,
               "output": 1.2,
-              "platform_fee_percent": 5,
+              "platform_fee_percent": 0,
               "cache_read": 0.02,
               "cache_write": 0.25,
               "long_context": [
@@ -4298,7 +4298,7 @@
             "pricing": {
               "input": 0.2,
               "output": 1.2,
-              "platform_fee_percent": 5,
+              "platform_fee_percent": 0,
               "long_context": [
                 {
                   "threshold": 272000,
@@ -4340,7 +4340,7 @@
             "pricing": {
               "input": 4,
               "output": 20,
-              "platform_fee_percent": 5,
+              "platform_fee_percent": 0,
               "cache_read": 0.4,
               "cache_write": 5,
               "long_context": [
@@ -4369,7 +4369,7 @@
             "pricing": {
               "input": 4,
               "output": 20,
-              "platform_fee_percent": 5,
+              "platform_fee_percent": 0,
               "cache_write": 5,
               "cache_write_schemes": [
                 "batch-settlement"
@@ -4415,7 +4415,7 @@
             "pricing": {
               "input": 4,
               "output": 20,
-              "platform_fee_percent": 5,
+              "platform_fee_percent": 0,
               "cache_read": 0.4,
               "cache_write": 5,
               "long_context": [
@@ -4444,7 +4444,7 @@
             "pricing": {
               "input": 4,
               "output": 20,
-              "platform_fee_percent": 5,
+              "platform_fee_percent": 0,
               "long_context": [
                 {
                   "threshold": 272000,
@@ -4486,7 +4486,7 @@
             "pricing": {
               "input": 2,
               "output": 12,
-              "platform_fee_percent": 5,
+              "platform_fee_percent": 0,
               "cache_read": 0.2,
               "cache_write": 2.5,
               "long_context": [
@@ -4515,7 +4515,7 @@
             "pricing": {
               "input": 2,
               "output": 12,
-              "platform_fee_percent": 5,
+              "platform_fee_percent": 0,
               "cache_write": 2.5,
               "cache_write_schemes": [
                 "batch-settlement"
@@ -4561,7 +4561,7 @@
             "pricing": {
               "input": 2,
               "output": 12,
-              "platform_fee_percent": 5,
+              "platform_fee_percent": 0,
               "cache_read": 0.2,
               "cache_write": 2.5,
               "long_context": [
@@ -4590,7 +4590,7 @@
             "pricing": {
               "input": 2,
               "output": 12,
-              "platform_fee_percent": 5,
+              "platform_fee_percent": 0,
               "long_context": [
                 {
                   "threshold": 272000,
@@ -4632,7 +4632,7 @@
             "pricing": {
               "input": 10,
               "output": 50,
-              "platform_fee_percent": 5,
+              "platform_fee_percent": 0,
               "cache_read": 1,
               "cache_write": 12.5,
               "long_context": [
@@ -4661,7 +4661,7 @@
             "pricing": {
               "input": 10,
               "output": 50,
-              "platform_fee_percent": 5,
+              "platform_fee_percent": 0,
               "cache_write": 12.5,
               "cache_write_schemes": [
                 "batch-settlement"
@@ -4707,7 +4707,7 @@
             "pricing": {
               "input": 0.1,
               "output": 0.5,
-              "platform_fee_percent": 5,
+              "platform_fee_percent": 0,
               "cache_read": 0.01,
               "cache_write": 0.125,
               "long_context": [
@@ -4736,7 +4736,7 @@
             "pricing": {
               "input": 0.1,
               "output": 0.5,
-              "platform_fee_percent": 5,
+              "platform_fee_percent": 0,
               "cache_write": 0.125,
               "cache_write_schemes": [
                 "batch-settlement"
@@ -4832,7 +4832,7 @@
             "pricing": {
               "input": 2,
               "output": 10,
-              "platform_fee_percent": 5,
+              "platform_fee_percent": 0,
               "cache_read": 0.2,
               "cache_write": 2.5,
               "long_context": [
@@ -4861,7 +4861,7 @@
             "pricing": {
               "input": 2,
               "output": 10,
-              "platform_fee_percent": 5,
+              "platform_fee_percent": 0,
               "cache_write": 2.5,
               "cache_write_schemes": [
                 "batch-settlement"
@@ -4907,7 +4907,7 @@
             "pricing": {
               "input": 2,
               "output": 10,
-              "platform_fee_percent": 5,
+              "platform_fee_percent": 0,
               "cache_read": 0.1,
               "cache_write": 2.5,
               "long_context": [
@@ -4936,7 +4936,7 @@
             "pricing": {
               "input": 2,
               "output": 10,
-              "platform_fee_percent": 5,
+              "platform_fee_percent": 0,
               "cache_write": 2.5,
               "cache_write_schemes": [
                 "batch-settlement"
@@ -4982,7 +4982,7 @@
             "pricing": {
               "input": 1,
               "output": 5,
-              "platform_fee_percent": 5,
+              "platform_fee_percent": 0,
               "cache_read": 0.05,
               "cache_write": 1.25,
               "long_context": [
@@ -5011,7 +5011,7 @@
             "pricing": {
               "input": 1,
               "output": 5,
-              "platform_fee_percent": 5,
+              "platform_fee_percent": 0,
               "cache_write": 1.25,
               "cache_write_schemes": [
                 "exact",
@@ -5058,7 +5058,7 @@
             "pricing": {
               "input": 8,
               "output": 40,
-              "platform_fee_percent": 5,
+              "platform_fee_percent": 0,
               "cache_read": 0.4,
               "cache_write": 10,
               "long_context": [
@@ -5087,7 +5087,7 @@
             "pricing": {
               "input": 8,
               "output": 40,
-              "platform_fee_percent": 5,
+              "platform_fee_percent": 0,
               "cache_write": 10,
               "cache_write_schemes": [
                 "exact",
@@ -5134,7 +5134,7 @@
             "pricing": {
               "input": 2,
               "output": 10,
-              "platform_fee_percent": 5,
+              "platform_fee_percent": 0,
               "cache_read": 0.1,
               "cache_write": 2.5,
               "long_context": [
@@ -5163,7 +5163,7 @@
             "pricing": {
               "input": 2,
               "output": 10,
-              "platform_fee_percent": 5,
+              "platform_fee_percent": 0,
               "cache_write": 2.5,
               "cache_write_schemes": [
                 "exact",
@@ -5202,7 +5202,7 @@
             ],
             "billing_mode": "per_image",
             "pricing": {
-              "per_image": 0.021,
+              "per_image": 0.02,
               "transaction_fee": 0.001
             }
           },
@@ -5233,7 +5233,7 @@
             ],
             "billing_mode": "per_image",
             "pricing": {
-              "per_image": 0.063,
+              "per_image": 0.06,
               "transaction_fee": 0.001
             }
           },
@@ -5244,7 +5244,7 @@
             ],
             "billing_mode": "per_image",
             "pricing": {
-              "per_image": 0.063
+              "per_image": 0.06
             }
           }
         }
@@ -5268,7 +5268,7 @@
             ],
             "billing_mode": "per_image",
             "pricing": {
-              "per_image": 0.294,
+              "per_image": 0.28,
               "transaction_fee": 0.001
             }
           },
@@ -5279,7 +5279,7 @@
             ],
             "billing_mode": "per_image",
             "pricing": {
-              "per_image": 0.294
+              "per_image": 0.28
             }
           }
         }
@@ -5303,7 +5303,7 @@
             ],
             "billing_mode": "per_image",
             "pricing": {
-              "per_image": 0.294,
+              "per_image": 0.28,
               "transaction_fee": 0.001
             }
           },
@@ -5314,7 +5314,7 @@
             ],
             "billing_mode": "per_image",
             "pricing": {
-              "per_image": 0.294
+              "per_image": 0.28
             }
           }
         }
@@ -5394,7 +5394,7 @@
             "pricing": {
               "input": 2,
               "output": 8,
-              "platform_fee_percent": 5,
+              "platform_fee_percent": 0,
               "cache_read": 0.5
             },
             "context_window": 200000,
@@ -5410,7 +5410,7 @@
             "pricing": {
               "input": 2,
               "output": 8,
-              "platform_fee_percent": 5
+              "platform_fee_percent": 0
             },
             "context_window": 200000,
             "max_output": 100000
@@ -5534,7 +5534,7 @@
             "pricing": {
               "input": 0.09,
               "output": 0.18,
-              "platform_fee_percent": 5
+              "platform_fee_percent": 0
             },
             "context_window": 1048576,
             "max_output": 131072
@@ -5549,7 +5549,7 @@
             "pricing": {
               "input": 0.09,
               "output": 0.18,
-              "platform_fee_percent": 5
+              "platform_fee_percent": 0
             },
             "context_window": 1048576,
             "max_output": 131072
@@ -5624,7 +5624,7 @@
             "pricing": {
               "input": 0.03,
               "output": 0.13,
-              "platform_fee_percent": 5,
+              "platform_fee_percent": 0,
               "long_context": [
                 {
                   "threshold": 32000,
@@ -5654,7 +5654,7 @@
             "pricing": {
               "input": 0.03,
               "output": 0.13,
-              "platform_fee_percent": 5
+              "platform_fee_percent": 0
             },
             "context_window": 1000000,
             "max_output": 65536
@@ -5686,7 +5686,7 @@
             "pricing": {
               "input": 1.475,
               "output": 4.425,
-              "platform_fee_percent": 5
+              "platform_fee_percent": 0
             },
             "context_window": 1000000,
             "max_output": 65536
@@ -5702,7 +5702,7 @@
             "pricing": {
               "input": 1.475,
               "output": 4.425,
-              "platform_fee_percent": 5
+              "platform_fee_percent": 0
             },
             "context_window": 1000000,
             "max_output": 65536
@@ -5734,7 +5734,7 @@
             "pricing": {
               "input": 0.32,
               "output": 1.28,
-              "platform_fee_percent": 5,
+              "platform_fee_percent": 0,
               "long_context": [
                 {
                   "threshold": 256000,
@@ -5758,7 +5758,7 @@
             "pricing": {
               "input": 0.32,
               "output": 1.28,
-              "platform_fee_percent": 5
+              "platform_fee_percent": 0
             },
             "context_window": 1000000,
             "max_output": 131072
@@ -5792,7 +5792,7 @@
             "pricing": {
               "input": 0.15,
               "output": 0.47,
-              "platform_fee_percent": 5
+              "platform_fee_percent": 0
             },
             "context_window": 1000000,
             "max_output": 131072
@@ -5809,7 +5809,7 @@
             "pricing": {
               "input": 0.15,
               "output": 0.47,
-              "platform_fee_percent": 5
+              "platform_fee_percent": 0
             },
             "context_window": 1000000,
             "max_output": 131072
@@ -5841,7 +5841,7 @@
             "pricing": {
               "input": 2,
               "output": 6,
-              "platform_fee_percent": 5
+              "platform_fee_percent": 0
             },
             "context_window": 1000000,
             "max_output": 131072
@@ -5857,7 +5857,7 @@
             "pricing": {
               "input": 2,
               "output": 6,
-              "platform_fee_percent": 5
+              "platform_fee_percent": 0
             },
             "context_window": 1000000,
             "max_output": 131072
@@ -5895,7 +5895,7 @@
             "pricing": {
               "input": 0.25,
               "output": 1,
-              "platform_fee_percent": 5
+              "platform_fee_percent": 0
             },
             "context_window": 1048576,
             "max_output": 131072
@@ -5927,7 +5927,7 @@
             "pricing": {
               "input": 0.834,
               "output": 2.501,
-              "platform_fee_percent": 5
+              "platform_fee_percent": 0
             },
             "context_window": 1048576,
             "max_output": 64000
@@ -5943,7 +5943,7 @@
             "pricing": {
               "input": 0.834,
               "output": 2.501,
-              "platform_fee_percent": 5
+              "platform_fee_percent": 0
             },
             "context_window": 1048576,
             "max_output": 64000
@@ -5977,7 +5977,7 @@
             "pricing": {
               "input": 1.25,
               "output": 2.5,
-              "platform_fee_percent": 5,
+              "platform_fee_percent": 0,
               "cache_read": 0.2,
               "long_context": [
                 {
@@ -6004,7 +6004,7 @@
             "pricing": {
               "input": 1.25,
               "output": 2.5,
-              "platform_fee_percent": 5,
+              "platform_fee_percent": 0,
               "long_context": [
                 {
                   "threshold": 200000,
@@ -6048,7 +6048,7 @@
             "pricing": {
               "input": 2,
               "output": 6,
-              "platform_fee_percent": 5,
+              "platform_fee_percent": 0,
               "cache_read": 0.3,
               "long_context": [
                 {
@@ -6076,7 +6076,7 @@
             "pricing": {
               "input": 2,
               "output": 6,
-              "platform_fee_percent": 5,
+              "platform_fee_percent": 0,
               "long_context": [
                 {
                   "threshold": 200000,
@@ -6120,7 +6120,7 @@
             "pricing": {
               "input": 2,
               "output": 6,
-              "platform_fee_percent": 5,
+              "platform_fee_percent": 0,
               "cache_read": 0.5,
               "long_context": [
                 {
@@ -6148,7 +6148,7 @@
             "pricing": {
               "input": 2,
               "output": 6,
-              "platform_fee_percent": 5,
+              "platform_fee_percent": 0,
               "long_context": [
                 {
                   "threshold": 200000,
@@ -6192,7 +6192,7 @@
             "pricing": {
               "input": 2,
               "output": 6,
-              "platform_fee_percent": 5,
+              "platform_fee_percent": 0,
               "cache_read": 0.5,
               "long_context": [
                 {
@@ -6220,7 +6220,7 @@
             "pricing": {
               "input": 2,
               "output": 6,
-              "platform_fee_percent": 5,
+              "platform_fee_percent": 0,
               "long_context": [
                 {
                   "threshold": 200000,
@@ -6258,7 +6258,7 @@
             "pricing": {
               "input": 1,
               "output": 2,
-              "platform_fee_percent": 5,
+              "platform_fee_percent": 0,
               "cache_read": 0.2,
               "long_context": [
                 {
@@ -6283,7 +6283,7 @@
             "pricing": {
               "input": 1,
               "output": 2,
-              "platform_fee_percent": 5,
+              "platform_fee_percent": 0,
               "long_context": [
                 {
                   "threshold": 200000,
@@ -6317,7 +6317,7 @@
             ],
             "billing_mode": "per_image",
             "pricing": {
-              "per_image": 0.021,
+              "per_image": 0.02,
               "transaction_fee": 0.001
             }
           },
@@ -6328,7 +6328,7 @@
             ],
             "billing_mode": "per_image",
             "pricing": {
-              "per_image": 0.021
+              "per_image": 0.02
             }
           }
         }
@@ -6352,7 +6352,7 @@
             ],
             "billing_mode": "per_image",
             "pricing": {
-              "per_image": 0.042,
+              "per_image": 0.04,
               "transaction_fee": 0.001
             }
           },
@@ -6363,7 +6363,7 @@
             ],
             "billing_mode": "per_image",
             "pricing": {
-              "per_image": 0.042
+              "per_image": 0.04
             }
           }
         }
@@ -6387,7 +6387,7 @@
             ],
             "billing_mode": "per_image",
             "pricing": {
-              "per_image": 0.063,
+              "per_image": 0.06,
               "transaction_fee": 0.001
             }
           },
@@ -6398,7 +6398,7 @@
             ],
             "billing_mode": "per_image",
             "pricing": {
-              "per_image": 0.063
+              "per_image": 0.06
             }
           }
         }
@@ -6514,7 +6514,7 @@
             "pricing": {
               "input": 0.14,
               "output": 0.28,
-              "platform_fee_percent": 5
+              "platform_fee_percent": 0
             },
             "context_window": 1048576,
             "max_output": 131072
@@ -6530,7 +6530,7 @@
             "pricing": {
               "input": 0.14,
               "output": 0.28,
-              "platform_fee_percent": 5
+              "platform_fee_percent": 0
             },
             "context_window": 1048576,
             "max_output": 131072
@@ -6560,7 +6560,7 @@
             "pricing": {
               "input": 0.435,
               "output": 0.87,
-              "platform_fee_percent": 5
+              "platform_fee_percent": 0
             },
             "context_window": 1048576,
             "max_output": 131072
@@ -6575,7 +6575,7 @@
             "pricing": {
               "input": 0.435,
               "output": 0.87,
-              "platform_fee_percent": 5
+              "platform_fee_percent": 0
             },
             "context_window": 1048576,
             "max_output": 131072
@@ -6601,7 +6601,7 @@
             ],
             "billing_mode": "per_image",
             "pricing": {
-              "per_image": 0.01575,
+              "per_image": 0.015,
               "transaction_fee": 0.001
             }
           },
@@ -6612,7 +6612,7 @@
             ],
             "billing_mode": "per_image",
             "pricing": {
-              "per_image": 0.01575
+              "per_image": 0.015
             }
           }
         }
@@ -6642,7 +6642,7 @@
             "pricing": {
               "input": 1,
               "output": 3.2,
-              "platform_fee_percent": 5,
+              "platform_fee_percent": 0,
               "cache_read": 0.2
             },
             "context_window": 200000,
@@ -6659,7 +6659,7 @@
             "pricing": {
               "input": 1,
               "output": 3.2,
-              "platform_fee_percent": 5
+              "platform_fee_percent": 0
             },
             "context_window": 200000,
             "max_output": 128000
@@ -6689,7 +6689,7 @@
             "pricing": {
               "input": 1.2,
               "output": 4,
-              "platform_fee_percent": 5
+              "platform_fee_percent": 0
             },
             "context_window": 200000,
             "max_output": 128000
@@ -6704,7 +6704,7 @@
             "pricing": {
               "input": 1.2,
               "output": 4,
-              "platform_fee_percent": 5
+              "platform_fee_percent": 0
             },
             "context_window": 200000,
             "max_output": 128000
@@ -6736,7 +6736,7 @@
             "pricing": {
               "input": 1.4,
               "output": 4.4,
-              "platform_fee_percent": 5,
+              "platform_fee_percent": 0,
               "cache_read": 0.26
             },
             "context_window": 200000,
@@ -6753,7 +6753,7 @@
             "pricing": {
               "input": 1.4,
               "output": 4.4,
-              "platform_fee_percent": 5
+              "platform_fee_percent": 0
             },
             "context_window": 200000,
             "max_output": 128000
@@ -6785,7 +6785,7 @@
             "pricing": {
               "input": 1.4,
               "output": 4.4,
-              "platform_fee_percent": 5,
+              "platform_fee_percent": 0,
               "cache_read": 0.26
             },
             "context_window": 1000000,
@@ -6802,7 +6802,7 @@
             "pricing": {
               "input": 1.4,
               "output": 4.4,
-              "platform_fee_percent": 5
+              "platform_fee_percent": 0
             },
             "context_window": 1000000,
             "max_output": 131072
@@ -6834,7 +6834,7 @@
             "pricing": {
               "input": 1.4,
               "output": 4.4,
-              "platform_fee_percent": 5,
+              "platform_fee_percent": 0,
               "cache_read": 0.26
             },
             "context_window": 1000000,
@@ -6851,7 +6851,7 @@
             "pricing": {
               "input": 1.4,
               "output": 4.4,
-              "platform_fee_percent": 5
+              "platform_fee_percent": 0
             },
             "context_window": 1000000,
             "max_output": 131072
@@ -6885,7 +6885,7 @@
             "pricing": {
               "input": 0.15,
               "output": 0.5,
-              "platform_fee_percent": 5,
+              "platform_fee_percent": 0,
               "cache_read": 0.03
             },
             "context_window": 1000000,
@@ -6903,7 +6903,7 @@
             "pricing": {
               "input": 0.15,
               "output": 0.5,
-              "platform_fee_percent": 5
+              "platform_fee_percent": 0
             },
             "context_window": 1000000,
             "max_output": 131072
@@ -6915,7 +6915,7 @@
   "picker_policy": {
     "schema_version": 1,
     "policy_version": "2026.11.27.1",
-    "catalog_version": "2026.11.27.1",
+    "catalog_version": "2026.12.01.1",
     "default_network": "solana",
     "compatibility_shortcuts": {
       "opus-4.6": "anthropic/claude-opus-4.6",
@@ -7317,7 +7317,7 @@
   "router_policy": {
     "schema_version": 1,
     "policy_version": "2026.11.27.1",
-    "catalog_version": "2026.11.27.1",
+    "catalog_version": "2026.12.01.1",
     "default_network": "solana",
     "status": "draft",
     "description": "Prototype model-specific policy for Router Core. Do not consume in production until benchmark review is complete.",
