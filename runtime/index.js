@@ -108,10 +108,14 @@ export function createCatalogClient(options = {}) {
         // swallowed: wait for that fetch, then run a fresh one so the caller
         // observes data fetched after the force request.
         if (!force || inflightForce) return inflight;
-        pendingForce ??= inflight.then(() => {
+        // Run it whether the in-flight fetch resolves or rejects (a throwing
+        // subscriber rejects it), or pendingForce would hold that rejection
+        // and swallow every later forced refresh.
+        const rerun = () => {
           pendingForce = undefined;
           return api.refresh({ force: true });
-        });
+        };
+        pendingForce ??= inflight.then(rerun, rerun);
         return pendingForce;
       }
       if (!force && now() < expiresAt) return Promise.resolve(current());
