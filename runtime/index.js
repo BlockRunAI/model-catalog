@@ -86,6 +86,8 @@ export function createCatalogClient(options = {}) {
   let lastError;
   let expiresAt = 0;
   let inflight;
+  let inflightForce = false;
+  let pendingForce;
   let etag;
   const now = options.now ?? Date.now;
   const fetcher = options.fetch ?? globalThis.fetch;
@@ -97,12 +99,27 @@ export function createCatalogClient(options = {}) {
     if (!response.ok) throw new Error(`Catalog HTTP ${response.status}`);
     return { body: await response.json(), etag: response.headers.get('etag') };
   }
-  return {
+  const api = {
     current,
     subscribe(listener) { listeners.add(listener); return () => listeners.delete(listener); },
     refresh({ force = false } = {}) {
-      if (inflight) return inflight;
+      if (inflight) {
+        // A forced refresh issued while a fetch is in flight must not be
+        // swallowed: wait for that fetch, then run a fresh one so the caller
+        // observes data fetched after the force request.
+        if (!force || inflightForce) return inflight;
+        // Run it whether the in-flight fetch resolves or rejects (a throwing
+        // subscriber rejects it), or pendingForce would hold that rejection
+        // and swallow every later forced refresh.
+        const rerun = () => {
+          pendingForce = undefined;
+          return api.refresh({ force: true });
+        };
+        pendingForce ??= inflight.then(rerun, rerun);
+        return pendingForce;
+      }
       if (!force && now() < expiresAt) return Promise.resolve(current());
+      inflightForce = force;
       inflight = (async () => {
         try {
           // Policy and gateway rows are fetched concurrently and independently:
@@ -145,8 +162,9 @@ export function createCatalogClient(options = {}) {
         const value = current();
         for (const listener of listeners) listener(value);
         return value;
-      })().finally(() => { inflight = undefined; });
+      })().finally(() => { inflight = undefined; inflightForce = false; });
       return inflight;
     },
   };
+  return api;
 }

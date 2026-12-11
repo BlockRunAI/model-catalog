@@ -104,6 +104,49 @@ test('TTL and concurrent refreshes share one fetch', async () => {
   await client.refresh(); assert.equal(calls, 1);
   clock = 111; await client.refresh(); assert.equal(calls, 2);
 });
+test('force during an in-flight refresh fetches again after it settles', async () => {
+  let calls = 0, rows = [row('test/old')], release;
+  const gate = new Promise(resolve => { release = resolve; });
+  const client = createCatalogClient({
+    ttlMs: 60000,
+    now: () => 100,
+    fetch: async () => {
+      calls++;
+      const captured = rows;
+      await gate;
+      return response(captured);
+    },
+  });
+  const first = client.refresh();
+  rows = [row('test/new')];
+  const forced = client.refresh({ force: true });
+  release();
+  const [initial, updated] = await Promise.all([first, forced]);
+  assert.equal(calls, 2, 'force must not be swallowed by the in-flight fetch');
+  assert.equal(initial.models[0].id, 'test/old');
+  assert.equal(updated.models[0].id, 'test/new');
+  assert.equal(client.current().models[0].id, 'test/new');
+});
+test('force still refetches when the in-flight refresh rejects', async () => {
+  let calls = 0, release, throwOnce = true;
+  const gate = new Promise(resolve => { release = resolve; });
+  const client = createCatalogClient({
+    ttlMs: 60000,
+    now: () => 100,
+    fetch: async () => { calls++; if (calls === 1) await gate; return response([row(`test/m${calls}`)]); },
+  });
+  client.subscribe(() => { if (throwOnce) { throwOnce = false; throw new Error('listener boom'); } });
+  const first = client.refresh();
+  const forced = client.refresh({ force: true });
+  release();
+  await assert.rejects(first, /listener boom/);
+  const updated = await forced;
+  assert.equal(calls, 2, 'force must run after a rejected in-flight fetch');
+  assert.equal(updated.models[0].id, 'test/m2');
+  // A later force during another in-flight fetch is not stuck on the old rejection.
+  const again = client.refresh({ force: true });
+  assert.equal((await again).models[0].id, 'test/m3');
+});
 for (const [name, rows] of Object.entries({ empty: [], duplicate: [row(), row()], negative: [row('test/a', { pricing: { input: -1, output: 1 } })], missing: [row('test/a', { pricing: {} })], freePaid: [row('test/a', { billing_mode: 'free' })] })) {
   test(`malformed ${name} update preserves last good data`, async () => {
     let bad = false;
