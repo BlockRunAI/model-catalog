@@ -110,6 +110,59 @@ the product adapter. `FRANKLIN_CATALOG_OFFLINE=1` supports repeatable tests.
 The package can be installed from a pinned GitHub archive without an npm
 registry release. This package contains no payment signing or settlement code.
 
+## 2026-12-12 refresh
+
+Catalog `2026.12.12.1` re-imports both rails (Base 125 rows, 123 listed;
+Solana 128, all listed; 89 chat models on each). Lifecycle, aliases and
+redirects carry over from `2026.12.01.1`; rows no longer on either rail stay in
+the catalog as unlisted.
+
+Recommended group, following the same rule as 2026-11-27 (each family's current
+model replaces its predecessor; superseded models stay listed, priced and
+pinnable):
+
+- OpenAI: `gpt-6.3-astra` ($8/$40, listed 2026-12-11) replaces GPT-6.2 Astra.
+- Anthropic: `claude-haiku-5.5` ($0.10/$0.50) replaces Haiku 4.5.
+- MiMo V2.5 and V2.5 Pro leave (retired, below).
+- Free: `stepfun/step-5-preview` joins, as in ClawRouter's list.
+
+New rows: `anthropic/claude-haiku-5.5`, `openai/gpt-6.3-astra`,
+`moonshot/kimi-k3.1-pro-fast` ($4/$20), `stepfun/step-5-preview` and
+`thinkingmachines/inkling-2-small` (free), `google/nano-banana-3`,
+`openai/gpt-image-2.6-flare`, `openai/gpt-image-2.6-sunburst`,
+`google/lyria-3.5`, `google/lyria-3-clip` and `elevenlabs/music-v2.5`.
+
+Retirements since `2026.12.01.1`, recorded as `lifecycle: "deprecated"` with
+the gateway's redirect target:
+
+| Id | Redirects to | Status |
+| --- | --- | --- |
+| `xiaomi/mimo-v2.5`, `xiaomi/mimo-v2.5-pro` | `deepseek/deepseek-v4.1-flash` | unlisted |
+| `nvidia/muse-glimmer-30b` | `nvidia/nemotron-3-super-120b` | unlisted |
+| `openai/gpt-image-1` | none: refused before payment (`model_retired`, suggests `openai/gpt-image-2`) | unlisted |
+| `openai/o3`, `openai/gpt-5-mini` (deprecated 2026-11-27) | unchanged | unlisted since 2026-12-11 |
+| `google/gemini-2.5-flash`, `google/gemini-2.5-pro` (deprecated 2026-11-27) | unchanged | unlisted since 2026-12-01 |
+
+Shortcuts: `gpt` moves to GPT-6.3 Astra; `haiku` and `anthropic/haiku` move to
+Haiku 5.5. `mimo`, `mimo-vision`, `mimo-v2.5`, `mimo-v2.5-pro` and `xiaomi` now
+point at DeepSeek V4.1 Flash, and `muse-glimmer-30b` at Nemotron 3 Super 120B,
+which is what the gateways answer for them. New exact-name shortcuts:
+`gpt-6.3-astra`, `claude-haiku-5.5`, `haiku-5.5`, `kimi-k3.1-pro-fast`,
+`step-5-preview`, `inkling-2-small`.
+
+Pricing moves since `2026.12.01.1`: DeepSeek V4.1 Flash (and its
+`deepseek-chat` / `deepseek-reasoner` ids) at the $0.093/$0.186 promotional
+price; Mistral Large 4 at Mistral's list $0.70/$2.10; DeepSeek V4 Pro cache
+read $0.21; GPT-5.6 Sol and Sol Pro back at OpenAI's list $5/$30 ($10/$45
+above 272K) after their promotion; ElevenLabs speech on Base 20% lower
+(Flash and Turbo $0.04, Multilingual and v3 $0.08 per 1K characters); Seed
+Audio on Solana $0.315 per 1K characters. Solana now publishes long-context
+cache-write rates on the GPT-5.6+ rows. On Base,
+`elevenlabs/turbo-v2.5` is no longer listed, and `nvidia/nemotron-3-ultra-550b`
+and `nvidia/nemotron-3.5-bolt` reported `available: false` at import time (the
+free-tier health signal); they stay in the policy. The draft router policy is
+unchanged apart from its catalog version.
+
 ## 2026-12-01 pricing refresh
 
 Catalog `2026.12.01.1` refreshes every network entry's `pricing` from the live
