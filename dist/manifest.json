@@ -1,22 +1,22 @@
 {
   "schema_version": 1,
-  "catalog_version": "2026.12.01.1",
+  "catalog_version": "2026.12.12.1",
   "artifacts": {
     "catalog.v1.json": {
-      "sha256": "ce4dd14092b101644affc625021fdfe2bb2a95e6855fe9bee4549d264fdbe6d1",
-      "bytes": 177334
+      "sha256": "503df19c54f20e09b64bcf17c86d4b0ad7a310006936f135d43006610d3910f7",
+      "bytes": 191602
     },
     "picker-policy.v1.json": {
-      "sha256": "35537ddaa9cc3fdc154e03cf2b7d517a2b3debdf202cb07e5f8eef236dd2b7ad",
-      "bytes": 18397
+      "sha256": "01f5ea70dcdc5a86d5565c6859d76b4925131b5b3fb7f97ea290d1bfcb75ed6f",
+      "bytes": 18728
     },
     "router-policy.v1.json": {
-      "sha256": "3476362387a806bb7b583365b1e1587b1f16de5c5e9461e345fab46f2eb90b1f",
+      "sha256": "e8c3f4f5da9c009cccf94021a3dc9e47bb6ed3239d6aa2529af6f111c8f7e432",
       "bytes": 1362
     },
     "snapshot.v1.json": {
-      "sha256": "5ddef9bfa6f2c14677140b0dd273202319176243fb2577c8d7b28aa420ca9e46",
-      "bytes": 211880
+      "sha256": "72a073970e42134a364355dd99851ee423b6ced76df121fc524f566e479f5804",
+      "bytes": 227573
     }
   }
 }
